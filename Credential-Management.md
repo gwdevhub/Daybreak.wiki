@@ -39,7 +39,7 @@ Click on the save button to save the changes
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/a81eca60-a477-44dd-a4e2-9647bb1d8c1e)
 
-3. Once you're done, [save the changes]($save-changes)
+3. Once you're done, [save the changes](#save-changes)
 
 ***
 
