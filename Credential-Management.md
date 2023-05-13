@@ -10,7 +10,7 @@ Click on the save button to save the changes
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/7fe9a8d2-74ba-44fa-b935-677c564f74fb)
 
 # Setting up a user account
-1. [Open Account settings view](wiki/CredentialManagement/Open_Account_settings_view)
+1. [Open Account settings view](#open-account-settings-view)
 
 2. Click on the Add button to add a new account entry
 
@@ -24,10 +24,10 @@ Click on the save button to save the changes
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/4c01f2a6-ddac-4593-86fd-7e506116eadd)
 
-5. [Once you're done, save the changes](wiki/CredentialManagement/Save_changes)
+5. [Once you're done, save the changes](#save-changes)
 
 # Switching between credentials
-1. [Open Account settings view](wiki/CredentialManagement/Open_Account_settings_view)
+1. [Open Account settings view](#open-account-settings-view)
 
 2. Click on the favorite button to switch to the desired account
 
