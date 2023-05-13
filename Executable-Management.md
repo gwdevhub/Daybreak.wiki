@@ -36,3 +36,5 @@ Click on the save button to save the changes
 2. Set the desired executable as active
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/e617f5d8-01ed-4777-9358-17cd5112356f)
+
+3. Once you're done, [save the changes](#save-changes)
