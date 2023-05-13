@@ -4,10 +4,14 @@
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/f71e10e8-521b-4b87-a5a2-ac46be6163de)
 
+***
+
 # Save changes
 Click on the save button to save the changes
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/7fe9a8d2-74ba-44fa-b935-677c564f74fb)
+
+***
 
 # Setting up a user account
 1. [Open Account settings view](#open-account-settings-view)
@@ -26,12 +30,16 @@ Click on the save button to save the changes
 
 5. [Once you're done, save the changes](#save-changes)
 
+***
+
 # Switching between credentials
 1. [Open Account settings view](#open-account-settings-view)
 
 2. Click on the favorite button to switch to the desired account
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/a81eca60-a477-44dd-a4e2-9647bb1d8c1e)
+
+***
 
 # Credential storage
 - Credentials are encrypted at rest using the [Windows DPAPI](https://en.wikipedia.org/wiki/Data_Protection_API) exposed through the [Protected Data API](https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.protecteddata?view=windowsdesktop-8.0)
