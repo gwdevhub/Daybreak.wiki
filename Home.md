@@ -1,3 +1,48 @@
 # Project rundown
 
 Daybreak is a custom launcher for the popular online RPG [Guild Wars](https://www.guildwars.com/en/).
+
+# Getting Started
+
+Follow this link to the [Getting Started page](https://github.com/AlexMacocian/Daybreak/wiki/Getting-Started)
+
+# Features
+- [Build template management](https://github.com/AlexMacocian/Daybreak/wiki/Build-Management#open-the-build-management-view)
+
+    Can manage the local build templates, create/edit/delete build templates, search and import build templates from the internet
+
+- [Build template synchronization](https://github.com/AlexMacocian/Daybreak/wiki/Build-Management#build-synchronization)
+
+    Can backup/restore build templates from a linked OneDrive account, show differences between local and remote builds and allows individual uploads/downloads
+
+- [Manage user credentials](https://github.com/AlexMacocian/Daybreak/wiki/Credential-Management)
+
+    Can manage multiple user credentials, allows the user to switch between them with the click of a button, stores the credentials encrypted locally and protects them using Windows APIs
+
+- [Download Guild Wars](https://github.com/AlexMacocian/Daybreak/wiki/Download-Guild-Wars)
+
+    Can download the Guild Wars installer and launch it
+
+- [Executable Management](https://github.com/AlexMacocian/Daybreak/wiki/Executable-Management)
+
+    Can manage multiple Guild Wars executables, allows the user to switch between them with the click of a button
+
+- [Multi-Box/Multi-Launch Support](https://github.com/AlexMacocian/Daybreak/wiki/Multi-Launch)
+
+    Can manage and launch multiple instances of Guild Wars concurrently
+
+- [Guild Wars Live Integration](https://github.com/AlexMacocian/Daybreak/wiki/Focus-View)
+
+    Can collect information from the current running executable and shows it in a centralized view with links and shortcuts to useful information. Links current quest to the quest wiki page, current map to the map wiki page, build pages, loads builds from the embedded browser and more features
+
+- [uMod and GWToolboxpp Integration](https://github.com/AlexMacocian/Daybreak/wiki/Mods)
+
+    Can install and manage uMod and GWToolboxpp. Can automatically launch uMod and GWToolboxpp when launching Guild Wars. Can download and manage tpf files for uMod
+
+- [Screen Auto-Placement](https://github.com/AlexMacocian/Daybreak/wiki/Screen-Affinity)
+
+    Can auto-place the Guild Wars window on the desired screen and location at launch
+
+- [Auto-Update](https://github.com/AlexMacocian/Daybreak/wiki/Version-Management)
+
+    Can monitor for new Daybreak versions and automatically download and install new versions when they are available. Can roll-back to previous versions from the version management view
