@@ -1,6 +1,6 @@
 # uMod support
 
-Daybreak provides support for uMod, automating the installation and texture management
+Daybreak provides support for [uMod](https://code.google.com/archive/p/texmod/wikis/uMod.wiki), automating the installation, texture management and launching of the tool
 
 ## Opening uMod view
 1. Expand the Mods section of the menu and open the uMod view
@@ -24,8 +24,10 @@ Daybreak provides support for uMod, automating the installation and texture mana
 
 2. If uMod is not installed, follow the [installation steps](#installing-umod)
 
-3. uMod view will tell you if uMod is enabled/disabled. Pressing yes will switch the state from enabled to disabled and vice-versa.
+3. uMod view will tell you if uMod is enabled/disabled. Pressing yes will switch the state from enabled to disabled and vice-versa
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/7c458093-13ca-484c-b586-528a99911f34)
+
+4. If enabled, uMod will be launched when launching Guild Wars through Daybreak
 
 ## uMod settings
 1. Expand the Settings menu section and open the uMod settings view
@@ -34,6 +36,7 @@ Daybreak provides support for uMod, automating the installation and texture mana
 
 2. Adjust the uMod settings in the uMod settings view
 
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/381e99cd-8a50-43c6-ae72-08ca68c176d6)
 
 ## uMod guide
 1. [Open uMod view](#opening-umod-view)
@@ -61,4 +64,45 @@ uMod integration can download and manage your uMod textures
 
 5. Add the downloaded mod to uMod
 
-- If 
+- If 'Auto-Enable Mods' setting is enabled in the [uMod settings view](#umod-settings), Daybreak will add the downloaded mod to [Daybreak Installation Folder]/uMod/ModList.txt. Import this template into uMod
+- If 'Auto-Enable Mods' is disabled, you will have to manually import the mod into uMod using the uMod GUI
+
+# GWToolboxpp support
+Daybreak provides support for [GWToolboxpp](https://www.gwtoolbox.com), automating the installation and launching of the tool.
+Daybreak will always install the latest version of GWToolboxpp taken from the [Github Releases](https://github.com/HasKha/GWToolboxpp/releases/)
+
+## Opening GWToolboxpp view
+1. Expand the Mods section of the menu and open the GWToolboxpp view
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/d3da93ac-ce8d-4abf-afa1-15e2ce556eef)
+
+## Installing GWToolboxpp
+1. [Open GWToolboxpp view](#opening-gwtoolboxpp-view)
+2. Follow the installation steps
+
+- If you already have GWToolboxpp installed on your PC, choose 'Yes' and select the path to your GWToolboxpp installation
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/f10bba83-a026-4a9b-b19f-fe7f1fb83416)
+    
+- If you don't already have GWToolboxpp installed on your PC, choose 'No' and wait for Daybreak to download GWToolboxpp 
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/c3720eaf-fe55-44cd-b0be-1cd000a75f7e)
+
+## Enabling and disabling GWToolboxpp
+1. [Open GWToolboxpp view](#opening-gwtoolboxpp-view)
+
+2. If GWToolboxpp is not installed, follow the [installation steps](#installing-gwtoolboxpp)
+
+3. GWToolboxpp view will tell you if GWToolboxpp is enabled/disabled. Pressing yes will switch the state from enabled to disabled and vice-versa
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/f66512ba-831e-4af4-8278-8f75ed492e06)
+
+4. If enabled, GWToolboxpp will be launched when launching Guild Wars through Daybreak
+
+## GWToolboxpp settings
+1. Expand the Settings menu section and open the GWToolbox settings view
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/a4bb2e07-ed44-458d-88ca-5c5588801bfa)
+
+2. Adjust the GWToolboxpp settings in the GWToolbox settings view
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/b20ff84b-177b-4893-8368-c4efa905a9c3)
