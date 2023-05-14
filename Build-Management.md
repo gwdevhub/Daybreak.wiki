@@ -65,6 +65,10 @@ Search for build by typing in the Search text box
     - Save the build by clicking on the save button
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/0747ddef-f40f-4f52-a849-4fe7a9f2b0fe)
 
+### Missing skill icons
+
+If skill icons are missing, [enable the icon downloader](https://github.com/AlexMacocian/Daybreak/wiki/Icon-Downloader#download-skill-icons)
+
 # Build synchronization
 
 Build synchronization stores your build list on your OneDrive (currently only OneDrive is supported) so that you can access your builds when changing devices.
