@@ -46,3 +46,7 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 - [Auto-Update](https://github.com/AlexMacocian/Daybreak/wiki/Version-Management)
 
     Can monitor for new Daybreak versions and automatically download and install new versions when they are available. Can roll-back to previous versions from the version management view
+
+- [Trade Chats](https://github.com/AlexMacocian/Daybreak/wiki/Trade-Chat)
+
+    Integrates with [Kamadan](https://kamadan.gwtoolbox.com/)/[Ascalon](https://ascalon.gwtoolbox.com/) Trade Chat to provide access to live trade requests, query for trade requests and material prices. Thanks to the folks at [Kamadan-Trade-Chat](https://github.com/3vcloud/kamadan-trade-chat) for providing the functionality and allowing me to integrate it into Daybreak
