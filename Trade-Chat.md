@@ -1,6 +1,6 @@
 # Kamadan/Ascalon Trade Chat
 
-Daybreak integrates with Kamadan and Ascalon trade chats. Get live trades, material quotes and query for specific trades.
+Daybreak integrates with [Kamadan](https://kamadan.gwtoolbox.com/) and [Ascalon](https://ascalon.gwtoolbox.com/) trade chats. Get live trades, material quotes and query for specific trades. Thanks to the folks at [Kamadan Trade Chat](https://github.com/3vcloud/kamadan-trade-chat) for allowing me to integrate their service into Daybreak
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/140e5e2c-f6ff-4023-a4b5-4993286bfcfa)
 
