@@ -2,7 +2,11 @@
 
 Powered by [Kamadan Trade Chat](https://kamadan.gwtoolbox.com/).
 
-Provides the ability to get current quotes for materials and views for following the price trends
+Provides the ability to get current quotes for materials and views for following the price trends.
+
+When requesting a price history for a new material, the history is fetched and cached locally. Subsequent requests will be fetched from the local cache.
+
+If more than 1 hour passed since the last entry in the local cache, the client will fetch the latest entries from the trade chat.
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/9d92755a-0471-47db-9e8e-3894dcce80c4)
 
