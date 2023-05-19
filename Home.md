@@ -49,4 +49,8 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 
 - [Trade Chats](https://github.com/AlexMacocian/Daybreak/wiki/Trade-Chat)
 
-    Integrates with [Kamadan](https://kamadan.gwtoolbox.com/)/[Ascalon](https://ascalon.gwtoolbox.com/) Trade Chat to provide access to live trade requests, query for trade requests and material prices. Thanks to the folks at [Kamadan-Trade-Chat](https://github.com/3vcloud/kamadan-trade-chat) for providing the functionality and allowing me to integrate it into Daybreak
+    Integrates with [Kamadan](https://kamadan.gwtoolbox.com/)/[Ascalon](https://ascalon.gwtoolbox.com/) Trade Chat to provide access to live trade requests, query for trade requests. Thanks to the folks at [Kamadan-Trade-Chat](https://github.com/3vcloud/kamadan-trade-chat) for providing the functionality and allowing me to integrate it into Daybreak
+
+- [Trader Quotes](https://github.com/AlexMacocian/Daybreak/wiki/Trader-Quotes)
+
+    Integrates with [Kamadan](https://kamadan.gwtoolbox.com/) to provide material prices and price trends. Provides a view for visualizing the history of prices
