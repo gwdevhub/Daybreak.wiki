@@ -86,6 +86,26 @@ When Daybreak detects that the character is in hard mode on a map, it enables th
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/0e07a922-9a2a-4768-9fd1-d3b760d2c917)
 
+# Inventory and Storage Component
+
+Daybreak will load the Inventory and Storage of the currently loaded character. To enable the Inventory Component, open the [Focus View Settings](#focus-view-settings) and flip the 'Inventory Component Enabled' toggle to On.
+
+The component will be located in the top right corner.
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/8bdb5548-1d46-4698-9da2-f48d7bd633a4)
+
+When displaying an unknown item, Daybreak will show the Id of the item
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/8b809c37-7167-454b-8984-38a62976b372)
+
+When displaying a known item, Daybreak will show the icon of the item
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/06c4cf84-3cff-4363-9228-37fd7f729e09)
+
+The item count is displayed in the left side of the item slot
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/1b286b8f-3f49-431c-9f5e-d711ade7daa4)
+
 # Focus View Minimap
 Daybreak collects information regarding the current instance, such as entities, landmarks, pathing map, etc.
 
