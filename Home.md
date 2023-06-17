@@ -58,3 +58,7 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 - [Notifications](https://github.com/AlexMacocian/Daybreak/wiki/Notifications)
 
     Implements a notification service that can display notifications and perform actions based on them
+
+- [Trade Alerts](https://github.com/AlexMacocian/Daybreak/wiki/Trade-Alerts)
+
+    Leverages the [Kamadan](https://kamadan.gwtoolbox.com/)/[Ascalon](https://ascalon.gwtoolbox.com/) Trade Chat integration to set up trade alerts based on rules. Will trigger [notifications](https://github.com/AlexMacocian/Daybreak/wiki/Notifications) when a trade message is found based on the configured rules
