@@ -62,3 +62,7 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 - [Trade Alerts](https://github.com/AlexMacocian/Daybreak/wiki/Trade-Alerts)
 
     Leverages the [Kamadan](https://kamadan.gwtoolbox.com/)/[Ascalon](https://ascalon.gwtoolbox.com/) Trade Chat integration to set up trade alerts based on rules. Will trigger [notifications](https://github.com/AlexMacocian/Daybreak/wiki/Notifications) when a trade message is found based on the configured rules
+
+- [Create Guild Wars Copies](https://github.com/AlexMacocian/Daybreak/wiki/Copy-Guild-Wars-Executable)
+
+    Can create new Guild Wars executables from existing ones, to be used with features such as [Multi-Launch](https://github.com/AlexMacocian/Daybreak/wiki/Multi-Launch). These copies will be automatically onboarded into Daybreak to be managed as all the other executables
