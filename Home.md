@@ -54,3 +54,7 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 - [Trader Quotes](https://github.com/AlexMacocian/Daybreak/wiki/Trader-Quotes)
 
     Integrates with [Kamadan](https://kamadan.gwtoolbox.com/) to provide material prices and price trends. Provides a view for visualizing the history of prices
+
+- [Notifications](https://github.com/AlexMacocian/Daybreak/wiki/Notifications)
+
+    Implements a notification service that can display notifications and perform actions based on them
