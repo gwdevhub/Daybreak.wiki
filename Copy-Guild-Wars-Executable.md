@@ -1,5 +1,7 @@
 Daybreak is capable of using an existing Guild Wars installation to create new ones (for example for [Multi-Launch](https://github.com/AlexMacocian/Daybreak/wiki/Multi-Launch) support)
 
+# Copying from an existing executable
+
 1. Expand the Guild Wars menu section and click on the 'Copy Guild Wars' button
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/080eb3dc-32e5-42bb-936b-7da7e879ec69)
