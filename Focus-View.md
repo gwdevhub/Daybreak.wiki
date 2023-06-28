@@ -137,6 +137,7 @@ Click on the hyperlinks in the context menus to redirect the embedded browser to
 Focus View is not meant as a replacement to GWToolboxpp, but it provides some functionality that is provided by GWToolboxpp as well
 
 GWToolboxpp injects the running Guild Wars executable with a dll that starts running under the Guild Wars process
+
 Focus View instead uses win32 APIs to read the Guild Wars process memory and map it into Daybreak memory
 
 ## Advantages
