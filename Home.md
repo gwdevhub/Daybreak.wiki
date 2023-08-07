@@ -66,3 +66,7 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 - [Create Guild Wars Copies](https://github.com/AlexMacocian/Daybreak/wiki/Copy-Guild-Wars-Executable)
 
     Can create new Guild Wars executables from existing ones, to be used with features such as [Multi-Launch](https://github.com/AlexMacocian/Daybreak/wiki/Multi-Launch). These copies will be automatically onboarded into Daybreak to be managed as all the other executables
+
+- [Seasonal Events Support](https://github.com/AlexMacocian/Daybreak/wiki/Seasonal-Events)
+
+    Daybreak detects when seasonal events are supposed to be active and notifies the user
