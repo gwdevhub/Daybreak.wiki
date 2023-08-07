@@ -106,3 +106,35 @@ Daybreak will always install the latest version of GWToolboxpp taken from the [G
 2. Adjust the GWToolboxpp settings in the GWToolbox settings view
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/b20ff84b-177b-4893-8368-c4efa905a9c3)
+
+# DSOAL support
+Daybreak provides support for [DSOAL](https://lemmy.wtf/post/27911), automating the installation and launching of the dll.
+Daybreak retrieves the binaries from [Github](https://github.com/ChthonVII/dsoal-GW1/releases/tag/r420%2Bgw1_rev1)
+
+## Opening DSOAL view
+1. Expand the Mods section of the menu and open the DSOAL view
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/c2490de3-b2cd-4476-ab5a-737bbba6b9d1)
+
+## Installing DSOAL
+1. [Open DSOAL view](#opening-dsoal-view)
+2. Daybreak will download and set up the binaries
+
+## Enabling and disabling DSOAL
+1. [Open DSOAL view](#opening-dsoal-view)
+
+2. If DSOAL is not installed, follow the [installation steps](#installing-dsoal)
+
+3. DSOAL view will tell you if DSOAL is enabled/disabled. Pressing yes will switch the state from enabled to disabled and vice-versa
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/00f49fd1-8847-4d59-a6f3-db8ed9eecf33)
+
+4. If enabled, DSOAL will be launched when launching Guild Wars through Daybreak
+
+## DSOAL settings
+1. Expand the Settings menu section and open the DSOAL settings view
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/89a32e6c-561d-49fe-9923-f4cce83af939)
+
+2. Adjust the DSOAL settings in the DSOAL settings view
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/79a128ed-6b49-4f7b-bccc-482aabd8c3b0)
