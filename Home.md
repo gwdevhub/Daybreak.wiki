@@ -35,9 +35,17 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 
     Can collect information from the current running executable and shows it in a centralized view with links and shortcuts to useful information. Links current quest to the quest wiki page, current map to the map wiki page, build pages, loads builds from the embedded browser and more features
 
-- [uMod and GWToolboxpp Integration](https://github.com/AlexMacocian/Daybreak/wiki/Mods)
+- [uMod Integration](https://github.com/AlexMacocian/Daybreak/wiki/Mods#umod-support)
 
-    Can install and manage uMod and GWToolboxpp. Can automatically launch uMod and GWToolboxpp when launching Guild Wars. Can download and manage tpf files for uMod
+    Can install and manage uMod. Can automatically launch uMod when launching Guild Wars. Can download and manage tpf files for uMod
+
+- [GwToolboxpp Integration](https://github.com/AlexMacocian/Daybreak/wiki/Mods#gwtoolboxpp-support)
+
+    Can install and manage GwToolboxpp. Can automatically launch GwToolboxpp when launching Guild Wars
+
+- [DSOAL Integration](https://github.com/AlexMacocian/Daybreak/wiki/Mods#dsoal-support)
+
+    Can install and manage DSOAL. Can automatically launch DSOAL when launching Guild Wars
 
 - [Screen Auto-Placement](https://github.com/AlexMacocian/Daybreak/wiki/Screen-Affinity)
 
