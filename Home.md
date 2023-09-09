@@ -19,6 +19,10 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 
     Can detect build templates when using the embedded browser by either selecting the template code and right-clicking it, or starting a download of a text file with a valid template code. Daybreak will detect, parse the build and open the build management view to allow the user to modify and save the build
 
+- [Build template sourcing](https://github.com/AlexMacocian/Daybreak/wiki/Build-Management#edit-a-build)
+
+    Daybreak can store the source of a build as a property of the build. When using the embedded browser to retrieve a build, the source is automatically set to the Url of the page from where the build has been retrieved. The build editor allows the user to open the source page
+
 - [Manage user credentials](https://github.com/AlexMacocian/Daybreak/wiki/Credential-Management)
 
     Can manage multiple user credentials, allows the user to switch between them with the click of a button, stores the credentials encrypted locally and protects them using Windows APIs
