@@ -36,6 +36,14 @@ Search for build by typing in the Search text box
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/9698def8-3920-4c87-8e1a-278fdc58b290)
 
+# Build template code detection
+
+Daybreak can detect builds when using the embedded browser. Selecting and right-clicking a valid build template code will open a context menu allowing the user to load the build, modify and save it.
+
+Alternatively, if downloading a text file containing a build template, Daybreak will check the content of the text file and if it matches a build template, it will load the build and allow the user to modify and save it.
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/38425ac1-48a2-4dd3-98df-7d4b24b62a9a)
+
 # Edit a build
 1. Open the [Build management view](#open-the-build-management-view)
 
