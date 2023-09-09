@@ -49,11 +49,15 @@ Alternatively, if downloading a text file containing a build template, Daybreak 
 
 2. Click on the desired build. This opens the build edit view
 
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/cd74d561-4681-4eaa-b0cb-1a1e7a8aaae4)
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/2bf2577b-10ce-44f2-88a4-e91162ad1e28)
 
 3. Adjust the build properties
     - Adjust the name by writing in the name text box. Prepend '[Folder Name]\' to add folders to the build path
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/b12fc65e-2fe5-479f-ab1a-8539ac764a2e)
+    - Adjust the source of the build. If the build has been downloaded through the embedded browser, this field will be automatically populated with the page it was retrieved from
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/01a4a6fa-3f52-41ff-a6c3-1e1bd57998bb)
+    - Clicking on the browser button next to the source will open a browser view with the source page of the build
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/6f8d2ede-5ace-495a-b16a-b0d48f23a8f7)
     - Adjust the build code by writing in the build code text box. This code can also be pasted in Guild Wars
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/52ae071b-e3c9-4401-9a8c-10e3d1bfefd0)
     - Adjust the professions by expanding the profession selection and clicking on the desired profession
