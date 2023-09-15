@@ -86,3 +86,7 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 - [Seasonal Events Support](https://github.com/AlexMacocian/Daybreak/wiki/Seasonal-Events)
 
     Daybreak detects when seasonal events are supposed to be active and notifies the user
+
+- [Plugin Support](https://github.com/AlexMacocian/Daybreak/wiki/Plugins)
+
+    Daybreak supports plugins written for the .net runtime. Daybreak can also enable/disable plugins. Please check the [wiki](https://github.com/AlexMacocian/Daybreak/wiki/Plugins) for details about plugin functionality and for a quickstart guide on writing your own plugins
