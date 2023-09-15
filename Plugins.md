@@ -120,3 +120,93 @@ Plugins also get to use the following methods
 `ILiveUpdateableOptions` allows to update the options and will also always retrieve the latest value of the options.
 8. `RegisterNotificationHandlers` provides a [INotificationHandlerProducer](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Notifications/INotificationHandlerProducer.cs) parameter. Here, the plugin can register a [INotificationHandler](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Models/Notifications/Handling/INotificationHandler.cs). This handler will get called when a notification associated with this handler is being opened. Check [INotificationService.NotifyInformation/NotifyError<TNotificationHandler>](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Notifications/INotificationService.cs) for details.
 9. `RegisterMods` provides a [IModsManager](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Mods/IModsManager.cs) parameter. Here, the plugin can register a [IModService](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Mods/IModService.cs).
+
+### LiteCollections
+
+Daybreak uses a LiteDB database for permanent storage. As an example, check out [PriceHistoryDatabase](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/TradeChat/PriceHistoryDatabase.cs).
+
+To set up a lite collection for DI usage, use `ProjectConfigurationBase.RegisterLiteCollection` method to configure a `ILiteCollection<TCollectionType>`.
+
+As type arguments, `RegisterLiteCollection` expects a `TCollectionType` that is the type of your model and a `TOptionsType` which is a class of type `ICollectionOptions<TCollectionType>`. Check out [NotificationStorageOptions](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Configuration/Options/NotificationStorageOptions.cs) for an example of how the implemetnation of `TOptionsType` should look like.
+
+`RegisterLiteCollection` will instruct the DI engine to build an `ILiteCollection<TCollectionType>` with a collection name specified in the `TOptionsType` class implementation.
+
+### Http Calls
+
+*It is strongly advised that you use the in-built http client implementation as it comes with hooks into the metrics and logging system. As such, once you follow the steps below for configuring and using the client, you'll get metrics on the average latency of your request in the Menu > Diagnostics > Metrics view as well as detailed logging of the request and responses in the Menu > Diagnostics > Logs view.*
+
+For an example, check out [ProjectConfiguration.RegisterResolvers](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Configuration/ProjectConfiguration.cs) for the DI configuration, and [BloogumClient](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Bloogum/BloogumClient.cs) for the actual usage of the HttpClient.
+
+Daybreak provides a built-in way of handling http calls. In the `RegisterResolvers` override, setup your desired http client with
+```C#
+serviceManager
+    .RegisterHttpClient<TService>()
+        .WithMessageHandler(this.SetupLoggingAndMetrics<TService>)
+        .WithDefaultRequestHeadersSetup(this.SetupDaybreakUserAgent)
+        .Build()
+```
+Now that the DI is configured, in your service `TService`, simply take a dependency on `IHttpClient<TService>`.
+
+### Logging
+
+By default, Daybreak comes with a `ILogger<T>` resolver implemented directly into the DI engine.
+
+For an example on how to perform logging, check [InternetCheckingService](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/InternetChecker/InternetCheckingService.cs) and the usage of `ILogger<InternetCheckingService>`.
+
+To log messages, take a dependency on `ILogger<TService>` and simply use it to log information.
+
+Your logs will be visible in Menu > Diagnostics > Logs view. You can also use `Ctrl + F` to search for key words through the logs.
+
+### Metrics
+
+*Currently, only metrics of type `double` are supported. Also, Daybreak doesn't currently store metrics across sessions. Once you close the application, your metrics will be lost*
+
+Daybreak exposes an [IMetricsService](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Metrics/IMetricsService.cs) through the DI engine.
+
+Simply take a dependency on `IMetricsService`.
+Then, create your histogram by calling `metricsService.CreateHistogram<double>`.
+For an example, check out [InternetCheckingService](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/InternetChecker/InternetCheckingService.cs)
+
+To record metrics, call `myHistogram.Record(value)`.
+
+You can view your metrics in the Menu > Diagnostics > Metrics.
+
+### Notifications
+
+Daybreak provides a service for emitting notifications to the user.
+
+Currently, notifications have two levels, `Information` and `Error`.
+
+To emit notifications, take a dependency on `INotificationService` and call `notificationService.NotifyInformation` or `notificationService.NotifyError`.
+
+Notifications support custom handlers that get triggered when the user opens the notification. For an example, check out the [TradeMessageNotificationHandler](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/TradeChat/Notifications/TradeMessageNotificationHandler.cs).
+
+To link notifications to your notification handler, implement a `TNotificationHandler` of type `INotificationHandler`, and call `notificationService.NotifyInformation<TNotificationHandler>`. Daybreak will link your handler to your notification, so when the user opens your notification, it triggers your handler.
+
+### Image Cache
+
+To improve performance, Daybreak implements an [IImageCache](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Images/IImageCache.cs) that is configurable through the options. Simply take a dependency on `IImageCache` and call `imageCache.GetImage(uri)` to get an ImageSource of your image. Then you can use that to display your image in your views.
+
+### Guild Wars Integration
+
+Daybreak integrates with Guild Wars through a memory scanner that scans your currently active Guild Wars instance. Check out [Focus View](https://github.com/AlexMacocian/Daybreak/wiki/Focus-View) for some examples of the capabilities of the scanner.
+
+To use the scanner into your plugin, take a dependency on [IGuildwarsMemoryCache](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Scanner/IGuildwarsMemoryCache.cs). The refresh rate of the cache can be configured in the Menu > Settings > Memory Reader.
+
+### View Navigation
+
+*Views are controls of type `UserControl`.*
+
+Daybreak provides a centralized way of navigating through views by using [IViewManager](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Navigation/IViewManager.cs).
+
+First, register your views in `RegisterViews` override.
+
+Then, take a dependency on `IViewManager` and use `viewManager.ShowView<TView>()` to navigate to your view. If you want to pass some data to your view, call `viewManager.ShowView<TView>(dataToPass)`. This data will be in the `DataContext` of your view.
+
+### Privilege Mode
+
+If your plugin requires Daybreak to run in privileged mode (eg. Administrator rights), take a dependency on [IPrivilegeManager](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Privilege/IPrivilegeManager.cs).
+
+Determine if Daybreak is already running in Privileged Mode by using `privilegeManager.AdminPrivileges`.
+
+If you want to escalate Daybreak to administrator, call `privilegeManager.RequestAdminPrivileges<TCancelView>(messageToUser, dataContextOfCancelView)`. In case the user declines the escalation, Daybreak will redirect the user to the `TCancelView` view. If you don't know what view to use, simply use `LauncherView` as a cancel view as this is the landing page of Daybreak.
