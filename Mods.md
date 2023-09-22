@@ -24,8 +24,8 @@ Daybreak provides support for [uMod](https://code.google.com/archive/p/texmod/wi
 
 2. If uMod is not installed, follow the [installation steps](#installing-umod)
 
-3. uMod view will tell you if uMod is enabled/disabled. Pressing yes will switch the state from enabled to disabled and vice-versa
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/7c458093-13ca-484c-b586-528a99911f34)
+3. Flip the switch in the top-left corner to enable/disable uMod
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/a4b47def-2733-4a86-bf86-33ae2c5e8719)
 
 4. If enabled, uMod will be launched when launching Guild Wars through Daybreak
 
@@ -36,23 +36,23 @@ Daybreak provides support for [uMod](https://code.google.com/archive/p/texmod/wi
 
 2. Adjust the uMod settings in the uMod settings view
 
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/381e99cd-8a50-43c6-ae72-08ca68c176d6)
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/4c034ce4-687c-48b6-a52b-aab6eadb79ad)
 
 ## uMod guide
 1. [Open uMod view](#opening-umod-view)
 
 2. Click on uMod wiki hyperlink to open an embedded browser and redirect to the uMod wiki
 
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/f8ab8a78-ef6b-44a8-95d1-88540ea53ecf)
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/af8fc7ed-3e6e-416d-946f-00b4f6daaa5f)
 
-## uMod mods
+## uMod mods download
 uMod integration can download and manage your uMod textures
 
 1. [Open uMod view](#opening-umod-view)
 
-2. Click on Player-made Modifications hyperlink to open an embedded browser and redirect to the Player-made Modifications page
+2. Click on the browser button to open an embedded browser and redirect to the Player-made Modifications page
 
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/b4479294-019d-4183-9dfa-4b1d9f4fbf62)
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/a1976640-5408-4170-ad8f-81fb2e88d02a)
 
 3. Navigate to the desired mod and click on the download link
 
@@ -62,10 +62,40 @@ uMod integration can download and manage your uMod textures
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/19a26a66-aa88-4afe-a32e-2272b8a529bf)
 
-5. Add the downloaded mod to uMod
+5. [Navigate back to uMod main view](#opening-umod-view)
 
-- If 'Auto-Enable Mods' setting is enabled in the [uMod settings view](#umod-settings), Daybreak will add the downloaded mod to [Daybreak Installation Folder]/uMod/ModList.txt. Import this template into uMod
-- If 'Auto-Enable Mods' is disabled, you will have to manually import the mod into uMod using the uMod GUI
+- If 'Auto-Enable Mods' setting is enabled in the [uMod settings view](#umod-settings), Daybreak will auto-enable the mod in the mod list
+- If 'Auto-Enable Mods' is disabled, you will have to manually enable the mod from the mod list
+
+## uMod mods import
+Daybreak can import already downloaded mods into the mod list. These mods will not be deleted once they are removed from the list.
+1. [Open uMod view](#opening-umod-view)
+
+2. Click on Open File button to open a file picker
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/3e625479-ed59-4136-bcfa-8e20efb56814)
+
+3. Select files to import. Daybreak will automatically ignore duplicates
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/5b036561-fd31-4a31-935d-b1e1b855bdc8)
+
+4. Click on open and manage your newly imported mods
+
+## uMod remove mods
+
+1. [Open uMod view](#opening-umod-view)
+
+2. Click on the bin button next to a mod to remove it. If the mod was downloaded through Daybreak, the mod file will also be deleted. If the mod was imported into Daybreak from an existing file, the mod file will not be deleted
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/fb2e0ac3-14c5-4045-8cf3-46976f27570d)
+
+## uMod save changes
+
+1. [Open uMod view](#opening-umod-view)
+
+2. Click on the Save button to save the changes
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/8ef7010d-ce35-4fc4-a25f-16c6d25cad9c)
 
 # GWToolboxpp support
 Daybreak provides support for [GWToolboxpp](https://www.gwtoolbox.com), automating the installation and launching of the tool.
