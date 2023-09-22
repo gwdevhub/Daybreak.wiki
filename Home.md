@@ -45,7 +45,7 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 
 - [uMod Integration](https://github.com/AlexMacocian/Daybreak/wiki/Mods#umod-support)
 
-    Can install and manage uMod. Can automatically launch uMod when launching Guild Wars. Can download and manage tpf files for uMod
+    Can install and manage uMod. Can automatically launch uMod dll when launching Guild Wars. Can download and manage tpf files for uMod
 
 - [GwToolboxpp Integration](https://github.com/AlexMacocian/Daybreak/wiki/Mods#gwtoolboxpp-support)
 
