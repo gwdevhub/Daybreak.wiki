@@ -97,43 +97,43 @@ Daybreak can import already downloaded mods into the mod list. These mods will n
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/8ef7010d-ce35-4fc4-a25f-16c6d25cad9c)
 
-# GWToolboxpp support
-Daybreak provides support for [GWToolboxpp](https://www.gwtoolbox.com), automating the installation and launching of the tool.
-Daybreak will always install the latest version of GWToolboxpp taken from the [Github Releases](https://github.com/HasKha/GWToolboxpp/releases/)
+# GWToolboxd support
+Daybreak provides support for [GWToolboxd](https://www.gwtoolbox.com), automating the installation and launching of the tool.
+Daybreak will always install the latest version of GWToolboxd taken from the [Github Releases](https://github.com/HasKha/GWToolboxpp/releases/)
 
-## Opening GWToolboxpp view
-1. Expand the Mods section of the menu and open the GWToolboxpp view
+## Opening GWToolbox view
+1. Expand the Mods section of the menu and open the GWToolbox view
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/d3da93ac-ce8d-4abf-afa1-15e2ce556eef)
 
-## Installing GWToolboxpp
-1. [Open GWToolboxpp view](#opening-gwtoolboxpp-view)
+## Installing GWToolbox
+1. [Open GWToolbox view](#opening-gwtoolboxpp-view)
 2. Follow the installation steps
 
-- If you already have GWToolboxpp installed on your PC, choose 'Yes' and select the path to your GWToolboxpp installation
+- If you already have GWToolbox installed on your PC, choose 'Yes' and select the path to your GWToolbox installation
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/f10bba83-a026-4a9b-b19f-fe7f1fb83416)
     
-- If you don't already have GWToolboxpp installed on your PC, choose 'No' and wait for Daybreak to download GWToolboxpp 
+- If you don't already have GWToolbox installed on your PC, choose 'No' and wait for Daybreak to download GWToolbox
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/c3720eaf-fe55-44cd-b0be-1cd000a75f7e)
 
-## Enabling and disabling GWToolboxpp
-1. [Open GWToolboxpp view](#opening-gwtoolboxpp-view)
+## Enabling and disabling GWToolbox
+1. [Open GWToolbox view](#opening-gwtoolboxpp-view)
 
-2. If GWToolboxpp is not installed, follow the [installation steps](#installing-gwtoolboxpp)
+2. If GWToolbox is not installed, follow the [installation steps](#installing-gwtoolboxpp)
 
-3. GWToolboxpp view will tell you if GWToolboxpp is enabled/disabled. Pressing yes will switch the state from enabled to disabled and vice-versa
+3. GWToolbox view will tell you if GWToolbox is enabled/disabled. Pressing yes will switch the state from enabled to disabled and vice-versa
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/f66512ba-831e-4af4-8278-8f75ed492e06)
 
-4. If enabled, GWToolboxpp will be launched when launching Guild Wars through Daybreak
+4. If enabled, GWToolbox will be launched when launching Guild Wars through Daybreak
 
-## GWToolboxpp settings
+## GWToolbox settings
 1. Expand the Settings menu section and open the GWToolbox settings view
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/a4bb2e07-ed44-458d-88ca-5c5588801bfa)
 
-2. Adjust the GWToolboxpp settings in the GWToolbox settings view
+2. Adjust the GWToolbox settings in the GWToolbox settings view
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/b20ff84b-177b-4893-8368-c4efa905a9c3)
 
