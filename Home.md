@@ -55,6 +55,10 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 
     Can install and manage DSOAL. Can automatically launch DSOAL when launching Guild Wars
 
+- [ReShade Integration](https://github.com/AlexMacocian/Daybreak/wiki/Mods#reshade-support)
+
+    Can install and manage ReShade. Can automatically launch ReShade when launching Guild Wars. Can download and manage ReShade shader packs and deploys them on startup
+
 - [Screen Auto-Placement](https://github.com/AlexMacocian/Daybreak/wiki/Screen-Affinity)
 
     Can auto-place the Guild Wars window on the desired screen and location at launch
