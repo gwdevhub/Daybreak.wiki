@@ -168,3 +168,93 @@ Daybreak retrieves the binaries from [Github](https://github.com/ChthonVII/dsoal
 2. Adjust the DSOAL settings in the DSOAL settings view
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/79a128ed-6b49-4f7b-bccc-482aabd8c3b0)
+
+# ReShade support
+Daybreak provides support for [ReShade](https://reshade.me/), automating the installation and deployment of the binaries and shader packages.
+Daybreak automatically manages the ReShade binaries.
+
+## Opening ReShade view
+1. Expand the Mods section of the menu and open the DSOAL view
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/9b369815-00fb-4296-b0fc-10cf404f39e6)
+
+## Installing ReShade
+1. [Open ReShade view](#opening-reshade-view)
+2. Daybreak will download and set up the binaries
+2.1. If you already have the ReShade installer, you can load it into Daybreak
+2.2. If you don't have the ReShade installer, Daybreak will download it and install it automatically
+
+## Enabling and disabling ReShade
+1. [Open ReShade view](#opening-reshade-view)
+
+2. If ReShade is not installed, follow the [installation steps](#installing-reshade)
+
+3. ReShade view will tell you if ReShade is enabled/disabled. Pressing yes will switch the state from enabled to disabled and vice-versa
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/6dc1becb-c866-4a72-b3bc-7082c3e81dfa)
+
+4. If enabled, ReShade will be launched when launching Guild Wars through Daybreak
+
+## ReShade settings
+1. Expand the Settings menu section and open the ReShade settings view
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/416f639d-08aa-46d1-b5b8-fa5afa3875f5)
+
+2. Adjust the ReShade settings in the ReShade settings view
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/450cac7d-5b43-4ded-a8c5-f8b88f15f837)
+
+### Importing shader packs
+
+Daybreak can import shader packs so that they can be used by ReShade.
+1. [Open ReShade View](#opening-reshade-view)
+2. Click on the 'Import' hyperlink
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/6702f72a-2be8-4442-aab7-f5a30e107246)
+
+3. Select the archive you want to import
+4. Daybreak will show a notification once the import operation is successful
+
+### Downloading shader packs
+
+Daybreak can download shader packs so that they can be used by ReShade. Daybreak supports downloading the stock ReShade packs, found at [ReShade Shader List](https://raw.githubusercontent.com/crosire/reshade-shaders/list/EffectPackages.ini)
+1. [Open ReShade View](#opening-reshade-view)
+2. Click on the 'Download' hyperlink
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/afcf2a01-de20-40f5-bd0f-b211f2acecd4)
+
+3. Select the package you want to download
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/9a8ac293-cd16-4b64-9779-f23e2e459fb0)
+
+4. Daybreak will show a notification once the import operation is successful
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/4fcfdc72-c5e0-47e1-b17f-06e16209a59c)
+
+### Adjusting ReShade configuration
+
+Daybreak maintains its own copy of the ReShade.ini. You need to adjust this config if you want the changes to go into effect when launching an executable.
+
+1. [Open ReShade View](#opening-reshade-view)
+2. Click on the 'ReShade.ini' hyperlink
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/c1672a76-e31a-4757-812f-c6532081e7c2)
+
+3. Daybreak will open a text editor with the contents of the config file
+4. Adjust the config and click the Save button
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/496a2b1b-32c8-4e76-b67c-d65c92448b0f)
+
+### Adjusting ReShade presets
+
+Daybreak maintains its own copy of the ReShadePreset.ini. You need to adjust this presets file if you want the changes to go into effect when launching an executable.
+
+1. [Open ReShade View](#opening-reshade-view)
+2. Click on the 'ReShadePreset.ini' hyperlink
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/b1dbb811-743a-47ed-b239-71b3acdd31f8)
+
+3. Daybreak will open a text editor with the contents of the preset file
+4. Adjust the preset and click the Save button
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/6135e0e3-29a9-4c92-b97a-2ed2c902fcbb)
