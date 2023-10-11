@@ -35,6 +35,10 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 
     Can manage multiple Guild Wars executables, allows the user to switch between them with the click of a button
 
+- [Multiple Launch Configurations](https://github.com/AlexMacocian/Daybreak/wiki/Launch-configurations)
+
+    Can manage multiple launch configurations with combinations of credentials and executables. Can attach to configurations once they're launched
+
 - [Multi-Box/Multi-Launch Support](https://github.com/AlexMacocian/Daybreak/wiki/Multi-Launch)
 
     Can manage and launch multiple instances of Guild Wars concurrently
