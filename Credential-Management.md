@@ -32,17 +32,6 @@ Click on the save button to save the changes
 
 ***
 
-# Switching between credentials
-1. [Open Account settings view](#open-account-settings-view)
-
-2. Click on the favorite button to switch to the desired account
-
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/a81eca60-a477-44dd-a4e2-9647bb1d8c1e)
-
-3. Once you're done, [save the changes](#save-changes)
-
-***
-
 # Credential storage
 - Credentials are encrypted at rest using the [Windows DPAPI](https://en.wikipedia.org/wiki/Data_Protection_API) exposed through the [Protected Data API](https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.protecteddata?view=windowsdesktop-8.0)
 - Credentials never leave your device
