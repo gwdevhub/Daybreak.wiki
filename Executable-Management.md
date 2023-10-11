@@ -25,16 +25,4 @@ Click on the save button to save the changes
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/aff4e39f-de30-4333-a53c-f310a54996be)
 
-4. Mark the executable as the active executable. If this is your first executable, it will be automatically marked as active
-
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/e617f5d8-01ed-4777-9358-17cd5112356f)
-
-5. Once you're done, [save the changes](#save-changes)
-
-# Switching executables
-1. [Open Executables settings view](#open-executables-settings-view)
-2. Set the desired executable as active
-
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/e617f5d8-01ed-4777-9358-17cd5112356f)
-
-3. Once you're done, [save the changes](#save-changes)
+4. Once you're done, [save the changes](#save-changes)
