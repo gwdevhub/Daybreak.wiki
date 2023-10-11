@@ -24,10 +24,6 @@ Click on the save button to save the changes
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/5deed351-8abb-4555-8c22-c0945531a572)
 
-4. Mark the credentials as the active set of credentials. If this is your first credential set, it will be automatically marked as active
-
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/4c01f2a6-ddac-4593-86fd-7e506116eadd)
-
 5. [Once you're done, save the changes](#save-changes)
 
 ***
