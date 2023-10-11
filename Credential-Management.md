@@ -24,7 +24,7 @@ Click on the save button to save the changes
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/5deed351-8abb-4555-8c22-c0945531a572)
 
-5. [Once you're done, save the changes](#save-changes)
+4. [Once you're done, save the changes](#save-changes)
 
 ***
 
