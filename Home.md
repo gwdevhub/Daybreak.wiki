@@ -59,6 +59,10 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 
     Can install and manage DSOAL. Can automatically launch DSOAL when launching Guild Wars
 
+- [DirectSong Integration](https://github.com/AlexMacocian/Daybreak/wiki/Mods#directsong-support)
+
+    Can install and manage DirectSong. Can automatically launch DirectSong when launching Guild Wars
+
 - [ReShade Integration](https://github.com/AlexMacocian/Daybreak/wiki/Mods#reshade-support)
 
     Can install and manage ReShade. Can automatically launch ReShade when launching Guild Wars. Can download and manage ReShade shader packs and deploys them on startup
