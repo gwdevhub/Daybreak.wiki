@@ -258,3 +258,35 @@ Daybreak maintains its own copy of the ReShadePreset.ini. You need to adjust thi
 4. Adjust the preset and click the Save button
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/6135e0e3-29a9-4c92-b97a-2ed2c902fcbb)
+
+# DirectSong support
+Daybreak provides support for [DirectSong](https://wiki.guildwars.com/wiki/DirectSong), automating the installation of the music packs and setting up the required dlls.
+Daybreak retrieves the files from [GuildWarsLegacy](https://guildwarslegacy.com/directsong/)
+
+## Opening DirectSong view
+1. Expand the Mods section of the menu and open the DirectSong view
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/994ab6d8-4c49-49dd-9368-b178dd12072c)
+
+## Installing DirectSong
+1. [Open DirectSong view](#opening-directsong-view)
+2. Daybreak will download and set up the files
+
+## Enabling and disabling DSOAL
+1. [Open DirectSong view](#opening-directsong-view)
+
+2. If DirectSong is not installed, follow the [installation steps](#installing-directsong)
+
+3. DirectSong view will tell you if DirectSong is enabled/disabled. Pressing yes will switch the state from enabled to disabled and vice-versa
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/b485679e-2166-43ce-ae38-8c52250578be)
+
+4. If enabled, DirectSong will be launched when launching Guild Wars through Daybreak
+
+## DirectSong settings
+1. Expand the Settings menu section and open the DirectSong settings view
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/fc3758a6-046c-4ddd-b22b-24d66ca2be58)
+
+2. Adjust the DirectSong settings in the DirectSong settings view
+
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/61db6c5b-0d22-42cc-a16d-45ee7b3af608)
