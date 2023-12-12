@@ -89,7 +89,7 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 
 - [Trade Alerts](https://github.com/AlexMacocian/Daybreak/wiki/Trade-Alerts)
 
-    Leverages the [Kamadan](https://kamadan.gwtoolbox.com/)/[Ascalon](https://ascalon.gwtoolbox.com/) Trade Chat integration to set up trade alerts based on rules. Will trigger [notifications](https://github.com/AlexMacocian/Daybreak/wiki/Notifications) when a trade message is found based on the configured rules
+    Leverages the [Kamadan](https://kamadan.gwtoolbox.com/)/[Ascalon](https://ascalon.gwtoolbox.com/) Trade Chat integration to set up trade alerts based on rules. Will trigger [notifications](https://github.com/AlexMacocian/Daybreak/wiki/Notifications) when a trade message is found based on the configured rules. Daybreak supports alerts for [Trader Quotes](https://github.com/AlexMacocian/Daybreak/wiki/Trader-Quotes), with alerts when the price is higher or lower than an upper or a lower target
 
 - [Create Guild Wars Copies](https://github.com/AlexMacocian/Daybreak/wiki/Copy-Guild-Wars-Executable)
 
