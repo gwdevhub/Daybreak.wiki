@@ -65,6 +65,8 @@ Once alerts are Enabled, they will automatically trigger based on the [alert rul
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/f2c1e953-e9e2-4b7c-8ae0-f3089afe0d3b)
 
+![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/ec27d5b6-a20e-48fe-ba65-5e2abc486117)
+
 Clicking on the notification will open a window with the trade details
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/03b014b6-cbf0-440e-a015-45af3bd2ab31)
