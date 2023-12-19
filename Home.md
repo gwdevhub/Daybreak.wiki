@@ -102,3 +102,7 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 - [Plugin Support](https://github.com/AlexMacocian/Daybreak/wiki/Plugins)
 
     Daybreak supports plugins written for the .net runtime. Daybreak can also enable/disable plugins. Please check the [wiki](https://github.com/AlexMacocian/Daybreak/wiki/Plugins) for details about plugin functionality and for a quickstart guide on writing your own plugins
+
+- [Setting Synchronization](https://github.com/AlexMacocian/Daybreak/wiki/Settings-Synchronization)
+    
+    Daybreak can back up and restore the launcher settings to a OneDrive account. These settings can be shared across devices by logging into OneDrive through the Daybreak launcher
