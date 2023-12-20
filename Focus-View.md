@@ -136,18 +136,6 @@ Click on the hyperlinks in the context menus to redirect the embedded browser to
 # Comparison to GWToolboxpp
 Focus View is not meant as a replacement to GWToolboxpp, but it provides some functionality that is provided by GWToolboxpp as well
 
-GWToolboxpp injects the running Guild Wars executable with a dll that starts running under the Guild Wars process
+Both Daybreak and GWToolboxpp inject the running Guild Wars executable with a dll that starts running under the Guild Wars process
 
-Focus View instead uses win32 APIs to read the Guild Wars process memory and map it into Daybreak memory
-
-## Advantages
-- Less intrusive way of information collection. Much less detectable as the Guild Wars process is completely unaffected by this method
-- Does not run under the same process as Guild Wars, does not use/share resources with the process
-- Does not need to take screen space from Guild Wars and can be placed on another monitor
-- Provides quick links and hyperlinks to useful pages such as current quest walkthroughs, builds for the current professions, etc.
-
-## Disadvantages
-- Much lower performance. Needs to copy the Guild Wars memory into Daybreak before being able to read it
-- Much bigger memory footprint. Needs to replicate the Guild Wars collected memory, basically duplicating the memory footprint of the collected information. This can be quite significant when loading the map collision details for pathfinding
-- Flickering/inconsistent data. Since Daybreak runs as a different process with a different tick rate, there is no easy way to guarantee that the read information is in a consistent state. Can be seen by flickering on the minimap as Daybreak is reading information in between update procs of Guild Wars
-- Can not alter the Guild Wars functionality. Daybreak interacts with Guild Wars in a strictly read-only mode. As such, Focus View cannot (and will not) be able to provide most of the functionality of GWToolboxpp (eg. Xunlai Chest opening, auto-administer consumables, etc.)
+Focus View currently runs exclusively in read mode. That means, it won't facilitate the automation of any action on the running guild wars process. Any information extracted from guild wars can only be displayed to the user, but it can't be changed.
