@@ -9,7 +9,7 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 # Features
 - [Build template management](https://github.com/AlexMacocian/Daybreak/wiki/Build-Management#open-the-build-management-view)
 
-    Can manage the local build templates, create/edit/delete build templates, search and import build templates from the internet
+    Can manage the local build templates, create/edit/delete build templates, search and import build templates from the internet. Daybreak support both single build templates as well as team build templates
 
 - [Build template synchronization](https://github.com/AlexMacocian/Daybreak/wiki/Build-Management#build-synchronization)
 
