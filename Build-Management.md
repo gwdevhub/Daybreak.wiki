@@ -15,9 +15,9 @@ Expand the Guild Wars menu section and open the Manage builds view
 # Create a new build
 1. Open the [Build management view](#open-the-build-management-view)
 
-2. Click on the add button in the top right of the build list
+2. Click on the add button in the top right of the build list. One button creates a team build and the other creates a single build
 
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/cbbe7578-04ee-43a0-bb1a-22ca3394913e)
+![image](https://github.com/gwdevhub/Daybreak/assets/19384932/f99347f1-91e5-4ea5-b74b-b8d6aa09aea8)
 
 # Manage the build list
 1. Open the [Build management view](#open-the-build-management-view)
@@ -42,6 +42,8 @@ Daybreak can detect builds when using the embedded browser. Selecting and right-
 
 Alternatively, if downloading a text file containing a build template, Daybreak will check the content of the text file and if it matches a build template, it will load the build and allow the user to modify and save it.
 
+Daybreak automatically detects single and team builds depending on the template code.
+
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/38425ac1-48a2-4dd3-98df-7d4b24b62a9a)
 
 # Edit a build
@@ -49,9 +51,13 @@ Alternatively, if downloading a text file containing a build template, Daybreak 
 
 2. Click on the desired build. This opens the build edit view
 
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/2bf2577b-10ce-44f2-88a4-e91162ad1e28)
+![image](https://github.com/gwdevhub/Daybreak/assets/19384932/64697e6c-a3f7-4294-ba30-662fb0e41206)
 
-3. Adjust the build properties
+3. If you want to convert this to a team build, click on the team build button in the top right part of the screen
+
+![image](https://github.com/gwdevhub/Daybreak/assets/19384932/676c7ec6-9cb2-435b-9952-34d68a839061)
+
+4. Adjust the build properties
     - Adjust the name by writing in the name text box. Prepend '[Folder Name]\' to add folders to the build path
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/b12fc65e-2fe5-479f-ab1a-8539ac764a2e)
     - Adjust the source of the build. If the build has been downloaded through the embedded browser, this field will be automatically populated with the page it was retrieved from
@@ -76,6 +82,27 @@ Alternatively, if downloading a text file containing a build template, Daybreak 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/38d444b5-1825-4a9f-bfd5-55128a43b1f4)
     - Save the build by clicking on the save button
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/0747ddef-f40f-4f52-a849-4fe7a9f2b0fe)
+
+
+### Adjusting team builds
+
+![image](https://github.com/gwdevhub/Daybreak/assets/19384932/afa97d7a-7ce1-4cc7-9056-d139785f955f)
+
+1. Code field contains the template code for the entire team build. Adjusting it will adjust all builds in the team build
+
+![image](https://github.com/gwdevhub/Daybreak/assets/19384932/c25a247a-d3e9-485a-a331-36beaa0b3d41)
+
+2. Sub-build code field contains the template code for the currently selected sub-build of the team build. Adjusting it will adjust only the currently selected build
+
+![image](https://github.com/gwdevhub/Daybreak/assets/19384932/0ce11284-1fcd-4982-a05d-c9aef81d8323)
+
+3. To add a new sub-build to the team build, click on the Add button in the top right of the Team builds section
+
+![image](https://github.com/gwdevhub/Daybreak/assets/19384932/01cd2ad9-b71f-4c82-a9fb-20633ced2907)
+
+4. To remove a sub-build from the team build, click on the Bin button in next to the desired build
+
+![image](https://github.com/gwdevhub/Daybreak/assets/19384932/6ab91065-8500-404c-ac47-30bbaa97f08c)
 
 ### Missing skill icons
 
