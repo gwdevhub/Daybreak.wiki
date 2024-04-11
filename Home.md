@@ -97,7 +97,7 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 
 - [Seasonal Events Support](https://github.com/AlexMacocian/Daybreak/wiki/Seasonal-Events)
 
-    Daybreak detects when seasonal events are supposed to be active and notifies the user
+    Daybreak detects when seasonal events are supposed to be active and notifies the user. Daybreak present the user with a Calendar view that shows each event and the days it takes place across days, months and years
 
 - [Plugin Support](https://github.com/AlexMacocian/Daybreak/wiki/Plugins)
 
