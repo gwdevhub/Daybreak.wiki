@@ -98,6 +98,8 @@ Plugins get to pick which configuration steps to override. As of writing this do
 - RegisterOptions
 - RegisterNotificationHandlers
 - RegisterMods
+- RegisterBrowserExtensions
+- RegisterLaunchArgumentHandlers
 
 Plugins also get to use the following methods
 - RegisterLiteCollection
@@ -120,6 +122,8 @@ Plugins also get to use the following methods
 `ILiveUpdateableOptions` allows to update the options and will also always retrieve the latest value of the options.
 8. `RegisterNotificationHandlers` provides a [INotificationHandlerProducer](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Notifications/INotificationHandlerProducer.cs) parameter. Here, the plugin can register a [INotificationHandler](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Models/Notifications/Handling/INotificationHandler.cs). This handler will get called when a notification associated with this handler is being opened. Check [INotificationService.NotifyInformation/NotifyError<TNotificationHandler>](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Notifications/INotificationService.cs) for details.
 9. `RegisterMods` provides a [IModsManager](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Mods/IModsManager.cs) parameter. Here, the plugin can register a [IModService](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Mods/IModService.cs).
+10. `RegisterBrowserExtensions` provides a [IBrowserExtensionsProducer](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak/Services/Browser/IBrowserExtensionsProducer.cs). Here, the plugin can register a [IBrowserExtension](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak/Services/Browser/IBrowserExtension.cs). Browser extensions allow the mod to set up Chrome extensions for the embedded browser.
+11. `RegisterLaunchArgumentHandlers` provides a [IArgumentHandlerProducer](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak/Services/ApplicationArguments/IArgumentHandlerProducer.cs). Here, the plugin can register a [IArgumentHandler](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak/Services/ApplicationArguments/ArgumentHandling/IArgumentHandler.cs). Argument handlers specify an identifier and expected count of arguments. On startup, if provided arguments match the identifier and expected count, the handler will be called to process the command line arguments.
 
 ### LiteCollections
 
