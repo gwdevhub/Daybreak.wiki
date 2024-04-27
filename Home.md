@@ -106,3 +106,7 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 - [Setting Synchronization](https://github.com/AlexMacocian/Daybreak/wiki/Settings-Synchronization)
     
     Daybreak can back up and restore the launcher settings to a OneDrive account. These settings can be shared across devices by logging into OneDrive through the Daybreak launcher
+
+- [Command Line Arguments](https://github.com/gwdevhub/Daybreak/wiki/Daybreak-Command-Line-Arguments)
+
+    Daybreak supports command line arguments when launching. Please check [Command Line Arguments Page](https://github.com/gwdevhub/Daybreak/wiki/Daybreak-Command-Line-Arguments) for supported arguments
