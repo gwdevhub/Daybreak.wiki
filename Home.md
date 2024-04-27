@@ -37,7 +37,7 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 
 - [Multiple Launch Configurations](https://github.com/AlexMacocian/Daybreak/wiki/Launch-configurations)
 
-    Can manage multiple launch configurations with combinations of credentials and executables. Can attach to configurations once they're launched
+    Can manage multiple launch configurations with combinations of credentials and executables. Can attach to configurations once they're launched. Launch configurations support passing arguments to Guild Wars when launching
 
 - [Multi-Box/Multi-Launch Support](https://github.com/AlexMacocian/Daybreak/wiki/Multi-Launch)
 
