@@ -41,8 +41,12 @@ Daybreak allows the creation of multiple launch configurations by combining exec
 
 3. Select a set of credentials and an executable
 
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/8924d4b5-643d-422c-94a2-44bab97d8299)
+![image](https://github.com/gwdevhub/Daybreak/assets/19384932/398f52e9-f152-48fa-b908-efb47c469505)
 
-4. Click on save button to create the configuration
+4. Adjust the arguments passed to Guild Wars
 
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/5f77a536-6eac-4889-b9b5-2a6e9603bbd2)
+![image](https://github.com/gwdevhub/Daybreak/assets/19384932/1c16f54d-d300-4707-9dcb-0c12d7bd3603)
+
+5. Click on save button to create the configuration
+
+![image](https://github.com/gwdevhub/Daybreak/assets/19384932/f952368e-c945-4051-a614-7b0f36928bda)
