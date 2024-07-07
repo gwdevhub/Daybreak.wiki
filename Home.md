@@ -33,7 +33,7 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 
 - [Executable Management](https://github.com/AlexMacocian/Daybreak/wiki/Executable-Management)
 
-    Can manage multiple Guild Wars executables, allows the user to switch between them with the click of a button. Maintains the executable versions and checks for updates
+    Can manage multiple Guild Wars executables, allows the user to switch between them with the click of a button. Maintains the executable versions and checks for updates. Daybreak will also verify executables and prompt the user to fix them if it detects any issues
 
 - [Multiple Launch Configurations](https://github.com/AlexMacocian/Daybreak/wiki/Launch-configurations)
 
