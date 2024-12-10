@@ -23,6 +23,10 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 
     Daybreak can store the source of a build as a property of the build. When using the embedded browser to retrieve a build, the source is automatically set to the Url of the page from where the build has been retrieved. The build editor allows the user to open the source page
 
+- [Integration with GWToolbox builds](https://github.com/gwdevhub/Daybreak/wiki/Build-Management#integration-with-gwtoolbox-builds)
+
+    Daybreak integrates with GWToolbox builds. Daybreak can load, edit and save builds from GWToolbox config as well as export vanilla builds to GWToolbox config
+
 - [Manage user credentials](https://github.com/AlexMacocian/Daybreak/wiki/Credential-Management)
 
     Can manage multiple user credentials, allows the user to switch between them with the click of a button, stores the credentials encrypted locally and protects them using Windows APIs
