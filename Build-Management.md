@@ -86,7 +86,7 @@ Daybreak automatically detects single and team builds depending on the template 
 
 ### Adjusting team builds
 
-![image](https://github.com/gwdevhub/Daybreak/assets/19384932/afa97d7a-7ce1-4cc7-9056-d139785f955f)
+![image](https://github.com/user-attachments/assets/26cd766b-8bf2-455d-9bc8-7f3daa357629)
 
 1. Code field contains the template code for the entire team build. Adjusting it will adjust all builds in the team build
 
@@ -179,3 +179,29 @@ means that the local and remote builds are the same.
 ## Revoking the authorization token
 To revoke the authorization token, sign in into your Microsoft account, navigate to the "Apps and services" page, select Daybreak and click "Remove these permissions"
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/62e84f86-582b-465b-9600-fd6e832c35e6)
+
+# Integration with GWToolbox builds
+Daybreak supports GWToolbox builds. It can load and save builds managed by GWToolbox as well as export vanilla Guild Wars builds into GWToolbox configuration.
+
+## Accessing GWToolbox builds
+1. Open the [Build management view](#open-the-build-management-view)
+
+2. GWToolbox builds have a label marked `GWToolboxpp build` above their names to indicate that they are builds fetched from GWToolbox config
+![image](https://github.com/user-attachments/assets/173d78d1-87fc-4845-8019-8c0d56e781cd)
+
+## Deleting a GWToolbox build
+Follow the steps for [deleting a build](#delete-an-existing-build)
+
+## Editing a GWToolbox build
+Daybreak treats GWToolbox builds as Team builds. Follow the guide for [adjusting team builds](#adjusting-team-builds)
+
+## Saving a GWToolbox build
+Daybreak saves changes made to a GWToolbox build to the config of GWToolbox. Follow the guide on [editing builds](#edit-a-build) to see how to save a build
+
+## Exporting a vanilla build to GWToolbox
+Daybreak allows you to export vanilla builds to GWToolbox config. Currently, Daybreak allows you to export only team builds to GWToolbox. Follow the guide on [editing builds](#edit-a-build) to learn how to convert a single build to a team build.
+
+To export a team build to GWToolbox, click on the GWToolbox icon in the top right corner of the screen, next to the save icon.
+![image](https://github.com/user-attachments/assets/5a1c03e2-cca4-4a9e-a351-cf8049dd0fb8)
+
+Once back in the [build list view](#open-the-build-management-view), your build should now appear in the list with the [GWToolbox label](#accessing-gwtoolbox-builds)
