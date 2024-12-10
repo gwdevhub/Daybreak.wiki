@@ -5,7 +5,7 @@ Focus View collects information about the current running Guild Wars instance an
 
 Please see [Comparison to GwToolboxpp](#comparison-to-gwtoolboxpp) for a comparison between the two tools
 
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/f0a9555f-ba65-4a5f-a71e-f89a8dd4d616)
+![image](https://github.com/user-attachments/assets/74d835e8-6b3a-4735-9724-ef60356b2af6)
 
 # Focus View settings
 1. Expand the Settings menu section and open the Focus View settings
@@ -86,56 +86,10 @@ When Daybreak detects that the character is in hard mode on a map, it enables th
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/0e07a922-9a2a-4768-9fd1-d3b760d2c917)
 
-# Inventory and Storage Component
-
-Daybreak will load the Inventory and Storage of the currently loaded character. To enable the Inventory Component, open the [Focus View Settings](#focus-view-settings) and flip the 'Inventory Component Enabled' toggle to On.
-
-The component will be located in the top right corner.
-
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/8bdb5548-1d46-4698-9da2-f48d7bd633a4)
-
-When displaying an unknown item, Daybreak will show the Id of the item
-
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/8b809c37-7167-454b-8984-38a62976b372)
-
-When displaying a known item, Daybreak will show the icon of the item
-
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/06c4cf84-3cff-4363-9228-37fd7f729e09)
-
-The item count is displayed in the left side of the item slot
-
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/1b286b8f-3f49-431c-9f5e-d711ade7daa4)
-
-# Focus View Minimap
-Daybreak collects information regarding the current instance, such as entities, landmarks, pathing map, etc.
-
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/e8dd24d1-e56b-4674-9b59-45b57b10d6fb)
-
-## Objective pathfinding
-1. Can be enabled in the [Focus View settings](#focus-view-settings)
-
-2. The minimap will perform pathfinding and display viable paths to the objective destination
-
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/ab3dddf2-916b-457e-8c1f-de0e49158612)
-
-## Engagement ranges
-The minimap will display the engagement range for the entire party
-
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/01cd14b1-cf4e-478e-b8e4-b57eeb2f2f7c)
-
-## Entity context
-Right clicking on any entity on the minimap will open a context menu with information about the entity
-
-Click on the hyperlinks in the context menus to redirect the embedded browser to the wiki url of the entity
-
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/d232e02c-1a77-4c34-84ae-588fcd4ed504)
-
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/ded8264c-7711-4bcf-b6d9-b2c631da678a)
-
-
 # Comparison to GWToolboxpp
-Focus View is not meant as a replacement to GWToolboxpp, but it provides some functionality that is provided by GWToolboxpp as well
+Focus View is not meant as a replacement to GWToolboxpp. Instead, it provides some functionality QOL functionality that is meant to compliment GWToolboxpp.
 
-Both Daybreak and GWToolboxpp inject the running Guild Wars executable with a dll that starts running under the Guild Wars process
+Daybreak scans the memory of Guild Wars (in a similar way as CheatEngine) to obtain its information.
+GWToolbox injects a module in the Guild Wars process in order to extend functionality.
 
 Focus View currently runs exclusively in read mode. That means, it won't facilitate the automation of any action on the running guild wars process. Any information extracted from guild wars can only be displayed to the user, but it can't be changed.
