@@ -59,7 +59,7 @@ As an example, check out [SimplePlugin](https://github.com/AlexMacocian/Daybreak
 
 To create a new plugin:
 1. Clone the Daybreak repository (https://github.com/AlexMacocian/Daybreak.git)
-2. Create a new .net (preferably core or .net5+) library in Visual Studio anywhere on your PC
+2. Create a new .net (preferably core or .net8+) library in Visual Studio anywhere on your PC
 3. Import Daybreak.csproj into your new Solution
 4. In your new .csproj, add a Project Reference to the Daybreak.csproj (*Note: Don't copy the exact path you see in this picture. Modify it to match the path from your .csproj to Daybreak.csproj*)
 
