@@ -100,6 +100,7 @@ Plugins get to pick which configuration steps to override. As of writing this do
 - RegisterMods
 - RegisterBrowserExtensions
 - RegisterLaunchArgumentHandlers
+- RegisterMenuButtons
 
 Plugins also get to use the following methods
 - RegisterLiteCollection
