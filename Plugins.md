@@ -94,7 +94,6 @@ Plugins get to pick which configuration steps to override. As of writing this do
 - RegisterViews
 - RegisterStartupActions
 - RegisterPostUpdateActions
-- RegisterDrawingModules
 - RegisterOptions
 - RegisterNotificationHandlers
 - RegisterMods
