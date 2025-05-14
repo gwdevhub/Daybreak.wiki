@@ -60,14 +60,14 @@ As an example, check out [SimplePlugin](https://github.com/AlexMacocian/Daybreak
 To create a new plugin:
 1. Clone the Daybreak repository (https://github.com/AlexMacocian/Daybreak.git)
 2. Create a new .net (preferably core or .net8+) library in Visual Studio anywhere on your PC
-3. Import Daybreak.csproj into your new Solution
-4. In your new .csproj, add a Project Reference to the Daybreak.csproj (*Note: Don't copy the exact path you see in this picture. Modify it to match the path from your .csproj to Daybreak.csproj*)
+3. Import Daybreak.Shared.csproj into your new Solution
+4. In your new .csproj, add a Project Reference to the Daybreak.Shared.csproj (*Note: Don't copy the exact path you see in this picture. Modify it to match the path from your .csproj to Daybreak.Shared.csproj*)
 
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/52d45569-a742-479b-9304-5ea4519e62b5)
+![image](https://github.com/user-attachments/assets/fe215146-e37b-44ab-bc78-7c0efefaf434)
 
 If successful, in Visual Studio, you should see Daybreak show up in the Dependencies tab
 
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/56158073-f567-464b-870c-6ea4fb7327fc)
+![image](https://github.com/user-attachments/assets/fdc0523e-2c83-465a-bdee-51e000f9d907)
 
 5. Create a new class and inherit from PluginConfigurationBase (from Daybreak.Models.Plugins namespace)
 ```C#
@@ -103,45 +103,33 @@ Plugins get to pick which configuration steps to override. As of writing this do
 - RegisterMenuButtons
 
 Plugins also get to use the following methods
-- RegisterLiteCollection
 - SetupLoggingAndMetrics
 - SetupDaybreakUserAgent
 - SetupChromeImpersonationUserAgent
 
 ### Configuration overrides cont.
 
-1. `RegisterResolvers` provides a [IServiceManager](https://github.com/AlexMacocian/Slim) parameter. In this override, a plugin can do advanced operations such as setting up dependency resolvers (used in DI). Please check the [ProjectConfiguration.cs](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Configuration/ProjectConfiguration.cs) for an example as to what you can do.
+1. `RegisterResolvers` provides a [IServiceManager](https://github.com/AlexMacocian/Slim) parameter. In this override, a plugin can do advanced operations such as setting up dependency resolvers (used in DI). Please check the [ProjectConfiguration.cs](https://github.com/gwdevhub/Daybreak/blob/master/Examples/Plugins/SimplePlugin/SimplePlugin/Configuration/PluginConfiguration.cs) for an example as to what you can do.
 2. `RegisterServices` provides a [IServiceCollection](https://learn.microsoft.com/en-us/dotnet/api/microsoft.extensions.dependencyinjection.iservicecollection?view=dotnet-plat-ext-7.0) parameter. This is the standard service collection used by most .net projects that implement DI. Here, a plugin can register its services and setup lifetimes for the services.
-3. `RegisterViews` provides a [IViewProducer](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Navigation/IViewProducer.cs) parameter. Here a plugin can register their own views (as a UserControl). Using [IViewManager](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Navigation/IViewManager.cs), the plugin can then later navigate to those views by calling `viewManager.ShowView<TRegisteredViewType>()`
-4. `RegisterStartupActions` provides a [IStartupActionsProducer](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Startup/IStartupActionProducer.cs) parameter. Here, the plugin can register a [StartupActionBase](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Startup/Actions/StartupActionBase.cs) that gets executed by Daybreak on startup.
-5. `RegisterPostUpdateActions` provides a [IPostUpdateActionsProducer](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Updater/PostUpdate/IPostUpdateActionProducer.cs) parameter. Here, the plugin can register a [PostUpdateActionBase](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Updater/PostUpdate/PostUpdateActionBase.cs) that gets executed by Daybreak after an update.
-6. `RegisterDrawingModules` provides a [IDrawingModuleProducer](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Drawing/IDrawingModuleProducer.cs) parameter. Here, the plugin can register a [DrawingModuleBase](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Drawing/Modules/DrawingModuleBase.cs). The drawing module is used when drawing the minimap in [FocusView](https://github.com/AlexMacocian/Daybreak/wiki/Focus-View).
-7. `RegisterOptions` provides an [IOptionsProducer](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Options/IOptionsProducer.cs) parameter. Here, the plugin can register options models that can later be retrieved using DI by requesting `IOptions<TOption>`, `ILiveOptions<TOption>`, `IUpdateableOptions<TOption>`, `ILiveUpdateableOptions<TOption>`.
+3. `RegisterViews` provides a [IViewProducer](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak.Shared/Services/Navigation/IViewProducer.cs) parameter. Here a plugin can register their own views (as a UserControl). Using [IViewManager](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak.Shared/Services/Navigation/IViewManager.cs), the plugin can then later navigate to those views by calling `viewManager.ShowView<TRegisteredViewType>()`
+4. `RegisterStartupActions` provides a [IStartupActionsProducer](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak.Shared/Services/Startup/IStartupActionProducer.cs) parameter. Here, the plugin can register a [StartupActionBase](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak.Shared/Models/StartupActionBase.cs) that gets executed by Daybreak on startup.
+5. `RegisterPostUpdateActions` provides a [IPostUpdateActionsProducer](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak.Shared/Services/Updater/PostUpdate/IPostUpdateActionProducer.cs) parameter. Here, the plugin can register a [PostUpdateActionBase](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak.Shared/Models/PostUpdateActionBase.cs) that gets executed by Daybreak after an update.
+6. `RegisterOptions` provides an [IOptionsProducer](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak.Shared/Services/Options/IOptionsProducer.cs) parameter. Here, the plugin can register options models that can later be retrieved using DI by requesting `IOptions<TOption>`, `ILiveOptions<TOption>`, `IUpdateableOptions<TOption>`, `ILiveUpdateableOptions<TOption>`.
 `IOptions` is a readonly value of the option that gets initialized once, meaning that if the options change during runtime, the value will not change unless requested again through DI.
 `ILiveOptions` requests the options value every time it is used in code, meaning that if the options change, the code will use the latest option.
 `IUpdateableOptions` provides a way for your code to update the options, but it won't always retrieve the latest value of the options.
 `ILiveUpdateableOptions` allows to update the options and will also always retrieve the latest value of the options.
-8. `RegisterNotificationHandlers` provides a [INotificationHandlerProducer](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Notifications/INotificationHandlerProducer.cs) parameter. Here, the plugin can register a [INotificationHandler](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Models/Notifications/Handling/INotificationHandler.cs). This handler will get called when a notification associated with this handler is being opened. Check [INotificationService.NotifyInformation/NotifyError<TNotificationHandler>](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Notifications/INotificationService.cs) for details.
-9. `RegisterMods` provides a [IModsManager](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Mods/IModsManager.cs) parameter. Here, the plugin can register a [IModService](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Mods/IModService.cs).
-10. `RegisterBrowserExtensions` provides a [IBrowserExtensionsProducer](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak/Services/Browser/IBrowserExtensionsProducer.cs). Here, the plugin can register a [IBrowserExtension](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak/Services/Browser/IBrowserExtension.cs). Browser extensions allow the mod to set up Chrome extensions for the embedded browser.
-11. `RegisterLaunchArgumentHandlers` provides a [IArgumentHandlerProducer](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak/Services/ApplicationArguments/IArgumentHandlerProducer.cs). Here, the plugin can register a [IArgumentHandler](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak/Services/ApplicationArguments/ArgumentHandling/IArgumentHandler.cs). Argument handlers specify an identifier and expected count of arguments. On startup, if provided arguments match the identifier and expected count, the handler will be called to process the command line arguments.
-12. `RegisterMenuButtons` provides a [IMenuServiceProducer](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak/Services/Menu/IMenuServiceProducer.cs). Menu buttons can be registered per categories, as seen in [ProjectConfiguration.RegisterMenuButtons](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak/Configuration/ProjectConfiguration.cs#L369).
-
-### LiteCollections
-
-Daybreak uses a LiteDB database for permanent storage. As an example, check out [PriceHistoryDatabase](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/TradeChat/PriceHistoryDatabase.cs).
-
-To set up a lite collection for DI usage, use `ProjectConfigurationBase.RegisterLiteCollection` method to configure a `ILiteCollection<TCollectionType>`.
-
-As type arguments, `RegisterLiteCollection` expects a `TCollectionType` that is the type of your model and a `TOptionsType` which is a class of type `ICollectionOptions<TCollectionType>`. Check out [NotificationStorageOptions](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Configuration/Options/NotificationStorageOptions.cs) for an example of how the implemetnation of `TOptionsType` should look like.
-
-`RegisterLiteCollection` will instruct the DI engine to build an `ILiteCollection<TCollectionType>` with a collection name specified in the `TOptionsType` class implementation.
+7. `RegisterNotificationHandlers` provides a [INotificationHandlerProducer](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Notifications/INotificationHandlerProducer.cs) parameter. Here, the plugin can register a [INotificationHandler](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak.Shared/Services/Notifications/INotificationHandlerProducer.cs). This handler will get called when a notification associated with this handler is being opened. Check [INotificationService.NotifyInformation/NotifyError<TNotificationHandler>](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak.Shared/Services/Notifications/INotificationService.cs) for details.
+8. `RegisterMods` provides a [IModsManager](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak.Shared/Services/Mods/IModsManager.cs) parameter. Here, the plugin can register a [IModService](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak.Shared/Services/Mods/IModService.cs).
+9. `RegisterBrowserExtensions` provides a [IBrowserExtensionsProducer](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak.Shared/Services/Browser/IBrowserExtensionsProducer.cs). Here, the plugin can register a [IBrowserExtension](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak.Shared/Services/Browser/IBrowserExtension.cs). Browser extensions allow the mod to set up Chrome extensions for the embedded browser.
+10. `RegisterLaunchArgumentHandlers` provides a [IArgumentHandlerProducer](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak/Services/ApplicationArguments/IArgumentHandlerProducer.cs). Here, the plugin can register a [IArgumentHandler](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak.Shared/Services/ApplicationArguments/IArgumentHandlerProducer.cs). Argument handlers specify an identifier and expected count of arguments. On startup, if provided arguments match the identifier and expected count, the handler will be called to process the command line arguments.
+11. `RegisterMenuButtons` provides a [IMenuServiceProducer](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak.Shared/Services/Menu/IMenuServiceProducer.cs). Menu buttons can be registered per categories, as seen in [ProjectConfiguration.RegisterMenuButtons](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak/Configuration/ProjectConfiguration.cs#L369).
 
 ### Http Calls
 
 *It is strongly advised that you use the in-built http client implementation as it comes with hooks into the metrics and logging system. As such, once you follow the steps below for configuring and using the client, you'll get metrics on the average latency of your request in the Menu > Diagnostics > Metrics view as well as detailed logging of the request and responses in the Menu > Diagnostics > Logs view.*
 
-For an example, check out [ProjectConfiguration.RegisterResolvers](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Configuration/ProjectConfiguration.cs) for the DI configuration, and [BloogumClient](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Bloogum/BloogumClient.cs) for the actual usage of the HttpClient.
+For an example, check out [ProjectConfiguration.RegisterResolvers](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak/Configuration/ProjectConfiguration.cs) for the DI configuration, and [DownloadService](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak/Services/Downloads/DownloadService.cs) for the actual usage of the HttpClient.
 
 Daybreak provides a built-in way of handling http calls. In the `RegisterResolvers` override, setup your desired http client with
 ```C#
@@ -167,11 +155,11 @@ Your logs will be visible in Menu > Diagnostics > Logs view. You can also use `C
 
 *Currently, only metrics of type `double` are supported. Also, Daybreak doesn't currently store metrics across sessions. Once you close the application, your metrics will be lost*
 
-Daybreak exposes an [IMetricsService](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Metrics/IMetricsService.cs) through the DI engine.
+Daybreak exposes an [IMetricsService](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak.Shared/Services/Metrics/IMetricsService.cs) through the DI engine.
 
 Simply take a dependency on `IMetricsService`.
 Then, create your histogram by calling `metricsService.CreateHistogram<double>`.
-For an example, check out [InternetCheckingService](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/InternetChecker/InternetCheckingService.cs)
+For an example, check out [InternetCheckingService](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak/Services/InternetChecker/InternetCheckingService.cs)
 
 To record metrics, call `myHistogram.Record(value)`.
 
@@ -185,25 +173,25 @@ Currently, notifications have two levels, `Information` and `Error`.
 
 To emit notifications, take a dependency on `INotificationService` and call `notificationService.NotifyInformation` or `notificationService.NotifyError`.
 
-Notifications support custom handlers that get triggered when the user opens the notification. For an example, check out the [TradeMessageNotificationHandler](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/TradeChat/Notifications/TradeMessageNotificationHandler.cs).
+Notifications support custom handlers that get triggered when the user opens the notification. For an example, check out the [TradeMessageNotificationHandler](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak/Services/TradeChat/Notifications/TradeMessageNotificationHandler.cs).
 
 To link notifications to your notification handler, implement a `TNotificationHandler` of type `INotificationHandler`, and call `notificationService.NotifyInformation<TNotificationHandler>`. Daybreak will link your handler to your notification, so when the user opens your notification, it triggers your handler.
 
 ### Image Cache
 
-To improve performance, Daybreak implements an [IImageCache](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Images/IImageCache.cs) that is configurable through the options. Simply take a dependency on `IImageCache` and call `imageCache.GetImage(uri)` to get an ImageSource of your image. Then you can use that to display your image in your views.
+To improve performance, Daybreak implements an [IImageCache](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak.Shared/Services/Images/IImageCache.cs) that is configurable through the options. Simply take a dependency on `IImageCache` and call `imageCache.GetImage(uri)` to get an ImageSource of your image. Then you can use that to display your image in your views.
 
 ### Guild Wars Integration
 
 Daybreak integrates with Guild Wars through a memory scanner that scans your currently active Guild Wars instance. Check out [Focus View](https://github.com/AlexMacocian/Daybreak/wiki/Focus-View) for some examples of the capabilities of the scanner.
 
-To use the scanner into your plugin, take a dependency on [IGuildwarsMemoryCache](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Scanner/IGuildwarsMemoryCache.cs). The refresh rate of the cache can be configured in the Menu > Settings > Memory Reader.
+To use the scanner into your plugin, take a dependency on [IGuildwarsMemoryCache](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak.Shared/Services/Scanner/IGuildwarsMemoryCache.cs). The refresh rate of the cache can be configured in the Menu > Settings > Memory Reader.
 
 ### View Navigation
 
 *Views are controls of type `UserControl`.*
 
-Daybreak provides a centralized way of navigating through views by using [IViewManager](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Navigation/IViewManager.cs).
+Daybreak provides a centralized way of navigating through views by using [IViewManager](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak.Shared/Services/Navigation/IViewManager.cs).
 
 First, register your views in `RegisterViews` override.
 
@@ -211,7 +199,7 @@ Then, take a dependency on `IViewManager` and use `viewManager.ShowView<TView>()
 
 ### Privilege Mode
 
-If your plugin requires Daybreak to run in privileged mode (eg. Administrator rights), take a dependency on [IPrivilegeManager](https://github.com/AlexMacocian/Daybreak/blob/master/Daybreak/Services/Privilege/IPrivilegeManager.cs).
+If your plugin requires Daybreak to run in privileged mode (eg. Administrator rights), take a dependency on [IPrivilegeManager](https://github.com/gwdevhub/Daybreak/blob/master/Daybreak.Shared/Services/Privilege/IPrivilegeManager.cs).
 
 Determine if Daybreak is already running in Privileged Mode by using `privilegeManager.AdminPrivileges`.
 
