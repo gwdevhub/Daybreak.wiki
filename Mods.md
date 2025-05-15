@@ -290,3 +290,35 @@ Daybreak retrieves the files from [GuildWarsLegacy](https://guildwarslegacy.com/
 2. Adjust the DirectSong settings in the DirectSong settings view
 
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/61db6c5b-0d22-42cc-a16d-45ee7b3af608)
+
+# DXVK Support
+Daybreak provides support for [DXVK](https://en.wikipedia.org/wiki/DXVK), automating the download and setup of the injectable module.
+Daybreak retrieves the files from [DXVK Github Page](https://github.com/doitsujin/dxvk/releases)
+
+## Opening DXVK view
+1. Expand the Mods section of the menu and open the DXVK view
+
+![image](https://github.com/user-attachments/assets/3b3ab627-9039-4937-b4ae-37ba38a1551e)
+
+## Installing DXVK
+1. [Open DXVK view](#opening-dxvk-view)
+2. Daybreak will download and set up the files
+
+## Enabling and disabling DXVK
+1. [Open DXVK view](#opening-dxvk-view)
+
+2. If DXVL is not installed, follow the [installation steps](#installing-dxvk)
+
+3. DXVK view will tell you if DXVK is enabled/disabled. Pressing yes will switch the state from enabled to disabled and vice-versa
+![image](https://github.com/user-attachments/assets/28a44708-b55c-4894-b1ec-ad6c1783ecf8)
+
+4. If enabled, DXVK will be set up when launching Guild Wars through Daybreak
+
+## DXVK settings
+1. Expand the Settings menu section and open the DXVK settings view
+
+![image](https://github.com/user-attachments/assets/a899c5b1-2cee-4e33-9063-b911ea27bf20)
+
+2. Adjust the DXVK settings in the DXVK settings view
+
+![image](https://github.com/user-attachments/assets/b4a54857-4e9b-48a2-ad7d-ea0598de6aa1)
