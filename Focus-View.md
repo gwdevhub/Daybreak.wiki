@@ -5,7 +5,7 @@ Focus View collects information about the current running Guild Wars instance an
 
 Please see [Comparison to GwToolboxpp](#comparison-to-gwtoolboxpp) for a comparison between the two tools
 
-![image](https://github.com/user-attachments/assets/74d835e8-6b3a-4735-9724-ef60356b2af6)
+![image](https://github.com/user-attachments/assets/d89caded-9b74-4c64-9e57-f6a4e0d990de)
 
 # Focus View settings
 1. Expand the Settings menu section and open the Focus View settings
@@ -20,6 +20,15 @@ Please see [Comparison to GwToolboxpp](#comparison-to-gwtoolboxpp) for a compari
 ![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/8bcbd2fe-fe7d-4fac-9ac7-8b90054f06ca)
 
 3. Modifying the Memory Reader Frequency will change how often does Focus View collect information from the Guild Wars process
+
+# Switching characters
+1. Click on the down arrow to show a list of available characters for your current account
+
+![image](https://github.com/user-attachments/assets/01ffc470-f569-4d36-8ba2-aaf25f7f254e)
+
+2. Click on the name of the character you want to switch to
+
+![image](https://github.com/user-attachments/assets/9d0f65f8-1b9b-4ba2-bc67-e793f7010270)
 
 # Load the current build into Daybreak
 1. Click on Edit Build in the top left section of the Focus View
