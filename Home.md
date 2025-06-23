@@ -7,6 +7,9 @@ Daybreak is a custom launcher for the popular online RPG [Guild Wars](https://ww
 Follow this link to the [Getting Started page](https://github.com/AlexMacocian/Daybreak/wiki/Getting-Started)
 
 # Features
+- [Guild Wars REST API](https://github.com/gwdevhub/Daybreak/wiki/Daybreak-API)
+    Can inject a REST API into Guild Wars that exposes some Guild Wars information such as builds and character stats over http. Useful for automating some of the features of Daybreak (eg. Character Switching or displaying Faction stats)
+
 - [Build template management](https://github.com/AlexMacocian/Daybreak/wiki/Build-Management#open-the-build-management-view)
 
     Can manage the local build templates, create/edit/delete build templates, search and import build templates from the internet. Daybreak support both single build templates as well as team build templates
