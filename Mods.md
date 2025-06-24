@@ -322,3 +322,10 @@ Daybreak retrieves the files from [DXVK Github Page](https://github.com/doitsuji
 2. Adjust the DXVK settings in the DXVK settings view
 
 ![image](https://github.com/user-attachments/assets/b4a54857-4e9b-48a2-ad7d-ea0598de6aa1)
+
+# Reapplying mods
+
+Mods can be reapplied to an executable. Daybreak detects when mods need to be reapplied (eg. if toolbox was closed in-game but Daybreak has it enabled).
+When Daybreak detects that a mod needs to be reapplied, it will prompt the user on Launcher view and a new button will appear, prompting the user to `Reapply mods`
+
+![image](https://github.com/user-attachments/assets/a4bf8315-4c4f-44a3-9726-a7f989de8be3)
