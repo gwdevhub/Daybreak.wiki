@@ -78,6 +78,10 @@ Follow this link to the [Getting Started page](https://github.com/AlexMacocian/D
 
     Can install and manage DXVK. Can automatically setup DXVK when launching Guild Wars.
 
+- [Runtime mod injection](https://github.com/gwdevhub/Daybreak/wiki/Mods#reapplying-mods)
+    
+    Can re-inject modules if they're detected to be missing. Eg. Daybreak can detect that toolbox is not running and will prompt the user to re-inject
+
 - [Screen Auto-Placement](https://github.com/AlexMacocian/Daybreak/wiki/Screen-Affinity)
 
     Can auto-place the Guild Wars window on the desired screen and location at launch
