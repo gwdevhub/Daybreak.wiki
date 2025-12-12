@@ -1,18 +1,21 @@
-## Daybreak API
+# Daybreak API
 
-### Summary
-- The **Daybreak API** is a lightweight HTTP service
+## Summary
+
+- **Daybreak API** is a lightweight HTTP service
 - Daybreak injects this service into Guild Wars on launch, when **Focus View** is enabled
 - Built as a NativeAOT–compiled C# DLL
 - Automatically loaded into the game process and hosts a REST+WebSocket API on `http://localhost:5080-5100`
-- All endpoints are documented via Swagger UI at [/swagger/index.html](http://localhost:5080/swagger/index.html)(http://localhost:5080/swagger/index.html)
+- All endpoints are documented via Swagger UI at [/swagger/index.html](http://localhost:5080/swagger/index.html)
 - Can query character select info, in-game state, builds, party loadouts, PvP stats, quest logs, and more—making it easy to build external tools, overlays or bots that integrate seamlessly with your running Guild Wars session
 
 ### Base URLs
+
 - `/api/v1/rest/...`
 - `/api/v1/ws/...`
 
 ### Character Select
+
 `GET api/v1/rest/character-select`
 Fetches the list of characters and the one you’re currently on
 
@@ -20,10 +23,12 @@ Fetches the list of characters and the one you’re currently on
 Switches to another character (by UUID or name)
 
 ### Login
+
 `GET api/v1/rest/login`
 Retrieves your current login info
 
 ### Main Player
+
 `GET api/v1/rest/main-player/state`
 Returns a snapshot of your live in-game state
 
@@ -49,6 +54,7 @@ Title progress information (e.g. Luxon/Kurzick)
 Connect with a websocket to receive state payloads on each game thread proc
 
 ### Party
+
 `GET api/v1/rest/party/loadout`
 Get your party loadout. This includes current builds for the player and heroes, hero positioning and hero behavior
 
@@ -56,6 +62,7 @@ Get your party loadout. This includes current builds for the player and heroes, 
 Sets your party loadout, including builds, hero positionings and hero behaviors
 
 ### Service Health
+
 `GET api/v1/rest/health`
 Checks that Daybreak.API is up and all sub-components are healthy
 

@@ -1,34 +1,20 @@
-# Open Account settings view
+# Credential Management
+
+## Open Account settings view
+
 1. Expand the Settings section of the menu
-2. Click on the Accounts button
+2. Click on the Accounts button  
+![image](assets/open-accounts.png)
 
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/f71e10e8-521b-4b87-a5a2-ac46be6163de)
+## Setting up a user account
 
-***
-
-# Save changes
-Click on the save button to save the changes
-
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/7fe9a8d2-74ba-44fa-b935-677c564f74fb)
-
-***
-
-# Setting up a user account
 1. [Open Account settings view](#open-account-settings-view)
-
-2. Click on the Add button to add a new account entry
-
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/315e644b-d05e-4479-be0a-e3870c73e81b)
-
+2. Click on the Add button to add a new account entry  
+![image](assets/create-credential.png)
 3. Fill in the account information
 
-![image](https://github.com/AlexMacocian/Daybreak/assets/19384932/5deed351-8abb-4555-8c22-c0945531a572)
+## Credential storage
 
-4. [Once you're done, save the changes](#save-changes)
-
-***
-
-# Credential storage
 - Credentials are encrypted at rest using the [Windows DPAPI](https://en.wikipedia.org/wiki/Data_Protection_API) exposed through the [Protected Data API](https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.protecteddata?view=windowsdesktop-8.0)
 - Credentials never leave your device
 - Credentials are not exposed or logged anywhere in the application
