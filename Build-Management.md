@@ -48,10 +48,6 @@ Search for build by typing in the Search text box
 
 ![image](assets/edit-team-build.png)
 
-### Missing skill icons
-
-If skill icons are missing, [enable the icon downloader](https://github.com/AlexMacocian/Daybreak/wiki/Icon-Downloader#download-skill-icons)
-
 ## Integration with GWToolbox builds
 
 Daybreak supports GWToolbox builds. It can load and save builds managed by GWToolbox as well as export vanilla Guild Wars builds into GWToolbox configuration.
