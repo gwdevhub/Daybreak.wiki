@@ -34,7 +34,7 @@ Follow this link to the [Getting Started page](Getting-Started)
 
     Can manage multiple Guild Wars executables, allows the user to switch between them with the click of a button. Maintains the executable versions and checks for updates. Daybreak will also verify executables and prompt the user to fix them if it detects any issues
 
-- [Multiple Launch Configurations](Launch-configurations)
+- [Multiple Launch Configurations](Launch-Configurations)
 
     Can manage multiple launch configurations with combinations of credentials and executables. Can attach to configurations once they're launched. Launch configurations support passing arguments to Guild Wars when launching
 
@@ -46,19 +46,19 @@ Follow this link to the [Getting Started page](Getting-Started)
 
     Can collect information from the current running executable and shows it in a centralized view with links and shortcuts to useful information. Links current quest to the quest wiki page, current map to the map wiki page, build pages, loads builds from the embedded browser and more features
 
-- [uMod Integration](Mods#umod-support)
+- [uMod/gMod Integration](GMod-Management)
 
     Can install and manage uMod. Can automatically launch uMod dll when launching Guild Wars. Can download and manage tpf files for uMod
 
-- [GwToolboxpp Integration](Mods#gwtoolboxpp-support)
+- [GwToolboxpp Integration](Mods#manage-a-mod)
 
     Can install and manage GwToolboxpp. Can automatically launch GwToolboxpp when launching Guild Wars
 
-- [DirectSong Integration](Mods#directsong-support)
+- [DirectSong Integration](Mods#manage-a-mod)
 
     Can install and manage DirectSong. Can automatically launch DirectSong when launching Guild Wars
 
-- [ReShade Integration](Mods#reshade-support)
+- [ReShade Integration](ReShade-Management)
 
     Can install and manage ReShade. Can automatically launch ReShade when launching Guild Wars. Can download and manage ReShade shader packs and deploys them on startup
 

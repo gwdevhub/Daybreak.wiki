@@ -38,7 +38,7 @@ Mods are user-installed modifications that enhance or change the functionality o
   - Enables custom Guild Wars soundtracks composed by Jeremy Soule
   - The files need to be downloaded before they can be used
   - Daybreak automatically downloads the files before enabling the mod for the first time
-- gMod
+- [gMod](GMod-Management)
   - [Developed by gwdevhub](https://github.com/gwdevhub/gMod)
   - Texture mod loader for Guild Wars
   - Replacement for uMod and texMod
@@ -46,7 +46,7 @@ Mods are user-installed modifications that enhance or change the functionality o
 - GWToolbox
   - [Developed by gwdevhub](https://github.com/gwdevhub/GWToolboxpp)
   - Provides a ton of quality of life features for Guild Wars
-- ReShade
+- [ReShade](ReShade-Management)
   - [Developed by crosire](https://reshade.me/)
   - Advanced post-processing injector for games and video software
   - Allows you to enhance the graphics of Guild Wars with custom shaders
