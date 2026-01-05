@@ -17,14 +17,23 @@ Mods are user-installed modifications that enhance or change the functionality o
 ## Install a mod
 
 1. Open the [Mod Management view](#open-mod-management-view)
-2. Enable the desired mod from the list. If the mod is not present in the list, download it from a trusted source and place it in the Daybreak mods folder
+2. Click on the install button and follow the instructions  
+![image](assets/install-a-mod.png)
+
+## Uninstall a mod
+
+1. Open the [Mod Management view](#open-mod-management-view)
+2. Disable the mod
+3. Click on the uninstall button  
+![image](assets/uninstall-a-mod.png)
 
 ## Manage a mod
 
 1. Open the [Mod Management view](#open-mod-management-view)
-2. Mods that can be managed will have a Manage button next to their Enabled switch
-3. Click on the Manage button to open the mod settings view  
-![image](assets/manage-mod.png)
+2. Enable the mod
+3. Mods that can be managed will have a Manage button next to their Enabled switch
+4. Click on the Manage button to open the mod settings view  
+![image](assets/manage-a-mod.png)
 
 ## Supported mod list
 
