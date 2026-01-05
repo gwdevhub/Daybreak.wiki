@@ -61,6 +61,11 @@ Get your party loadout. This includes current builds for the player and heroes, 
 `POST api/v1/rest/party/loadout`
 Sets your party loadout, including builds, hero positionings and hero behaviors
 
+### Inventory
+
+`GET api/v1/rest/inventory`
+Fetches your current inventory items. This includes item IDs, quantities and names
+
 ### Service Health
 
 `GET api/v1/rest/health`
@@ -85,3 +90,4 @@ PartyLoadout | Collection of PartyLoadoutEntry
 PartyLoadoutEntry | One hero: hero ID, behavior, embedded BuildEntry
 HealthCheckResponse | Overall service health summary
 HealthCheckEntryResponse | Per-component health details (status, description, data, tags)
+InventoryInformation | List of bags with their items, quantities and names
