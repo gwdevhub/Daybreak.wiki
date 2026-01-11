@@ -52,6 +52,9 @@ Mods are user-installed modifications that enhance or change the functionality o
   - Texture mod loader for Guild Wars
   - Replacement for uMod and texMod
   - Daybreak manages the setup and deployment of texture packs
+- GuildWars Version Checker
+  - Checks for updates to the Guild Wars client and notifies you when a new version is available
+  - Disables launch if the client is out of date
 - GWToolbox
   - [Developed by gwdevhub](https://github.com/gwdevhub/GWToolboxpp)
   - Provides a ton of quality of life features for Guild Wars
