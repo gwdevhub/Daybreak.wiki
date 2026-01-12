@@ -4,7 +4,7 @@ Daybreak can monitor the [Kamadan](https://kamadan.gwtoolbox.com) and [Ascalon](
 
 ## Accessing Alerts View
 
-1. Expand the Trade menu section and click on the Alerts button  
+1. Expand the Services menu section and click on the Alerts button  
 ![image](assets/open-trade-alerts.png)
 2. A list of trade alerts will appear on the main screen  
 

@@ -4,5 +4,5 @@ Daybreak integrates with [Kamadan](https://kamadan.gwtoolbox.com/) and [Ascalon]
 
 ## Getting started
 
-1. Expand the Trade menu section and open Kamadan or Ascalon trade chat views  
+1. Expand the Services menu section and open Kamadan or Ascalon trade chat views  
 ![image](assets/open-trade-chat.png)

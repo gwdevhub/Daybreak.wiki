@@ -70,9 +70,17 @@ Follow this link to the [Getting Started page](Getting-Started)
 
     Can monitor for new Daybreak versions and automatically download and install new versions when they are available. Can roll-back to previous versions from the version management view
 
+- [Gw Market](Gwmarket)
+
+    Integrates with [Gw Market](https://gwmarket.net/) to provide automatic inventory scanning and player certification
+
 - [Trade Chats](Trade-Chat)
 
     Integrates with [Kamadan](https://kamadan.gwtoolbox.com/)/[Ascalon](https://ascalon.gwtoolbox.com/) Trade Chat to provide access to live trade requests, query for trade requests. Thanks to the folks at [Kamadan-Trade-Chat](https://github.com/3vcloud/kamadan-trade-chat) for providing the functionality and allowing me to integrate it into Daybreak
+
+- [Party Search](Party-Search)
+
+    Integrates with [Party Search](https://party.gwtoolbox.com/) to provide access to live party listings
 
 - [Trader Quotes](Trader-Quotes)
 

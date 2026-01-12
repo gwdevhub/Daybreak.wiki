@@ -4,7 +4,7 @@
 
 ## Opening Calendar View
 
-1. Expand the Guild Wars menu section and open the Event Calendar view  
+1. Expand the Services menu section and open the Event Calendar view  
 ![image](assets/open-event-calendar.png)
 
 ## Using Calendar View
