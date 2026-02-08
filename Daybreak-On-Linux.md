@@ -1,12 +1,12 @@
 # Daybreak Launcher on Linux – Installation Guide (Experimental)
 
+Daybreak can be run on linux in 2 ways:
+- **Using the launcher compiled for Linux from [releases](https://github.com/gwdevhub/Daybreak/releases)**
+- Using wine to run the Windows version of Daybreak
+
+The guide below will walk you through the steps of setting up Daybreak on Linux through Wine.
+
 Source: [Reynbow/guildwars](https://github.com/Reynbow/guildwars)
-
-## Overview
-
-This guide will help you install and configure the Daybreak launcher for Guild Wars on Linux using Faugus.
-
----
 
 ### Install Faugus
 
