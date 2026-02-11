@@ -63,3 +63,7 @@ Mods are user-installed modifications that enhance or change the functionality o
   - Advanced post-processing injector for games and video software
   - Allows you to enhance the graphics of Guild Wars with custom shaders
   - Daybreak manages the setup and deployment of ReShade
+- DXVK
+  - [Developed by doitsujin](https://github.com/doitsujin/dxvk)
+  - A vulkan based implementation of D3D9
+  - Provides smoother framerate on some machines

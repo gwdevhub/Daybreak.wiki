@@ -8,6 +8,9 @@ Follow this link to the [Getting Started page](Getting-Started)
 
 ## Features
 
+- [Native Linux Support](Daybreak-On-Linux)  
+    Daybreak runs natively under linux. When setting up an executable, Daybreak will automatically setup and manage Wine and do all the injection through the managed wine instance. The executables get to stay the same way as they would under Windows.
+
 - [Guild Wars REST API](Daybreak-API)
     Can inject a REST API into Guild Wars that exposes some Guild Wars information such as builds and character stats over http. Useful for automating some of the features of Daybreak (eg. Character Switching or displaying Faction stats)
 
@@ -34,9 +37,12 @@ Follow this link to the [Getting Started page](Getting-Started)
 
     Can manage multiple Guild Wars executables, allows the user to switch between them with the click of a button. Maintains the executable versions and checks for updates. Daybreak will also verify executables and prompt the user to fix them if it detects any issues
 
-- [Multiple Launch Configurations](Launch-Configurations)
+- [Multiple Launch Configurations](Launch-configurations)
 
     Can manage multiple launch configurations with combinations of credentials and executables. Can attach to configurations once they're launched. Launch configurations support passing arguments to Guild Wars when launching
+
+- [Launch Configuration Scoped Mods](Launch-configurations#Color-coding-launch-configurations)  
+    Can assign colors to each launch configuration for better visibility
 
 - [Multi-Box/Multi-Launch Support](Multi-Launch)
 
@@ -81,10 +87,6 @@ Follow this link to the [Getting Started page](Getting-Started)
 - [Party Search](Party-Search)
 
     Integrates with [Party Search](https://party.gwtoolbox.com/) to provide access to live party listings
-
-- [Trader Quotes](Trader-Quotes)
-
-    Integrates with [Kamadan](https://kamadan.gwtoolbox.com/) to provide material prices and price trends. Provides a view for visualizing the history of prices
 
 - [Notifications](Notifications)
 

@@ -29,3 +29,20 @@ Daybreak allows the creation of multiple launch configurations by combining exec
 2. Click on the configuration you want to modify
 3. Select a set of credentials and an executable
 4. Adjust the arguments passed to Guild Wars
+
+## Custom mod loadout
+
+Launch configurations let you configure which mods to run
+for a specific configuration. This will overwrite the default
+mods that were set up on the global configuration.
+
+1. [Access the launch configuration settings](#access-launch-configurations-settings)
+2. Click on the checkbox next to custom mod loadout
+3. Click on Manage Mods to manage mods for this particular config  
+![image](assets/launch-configurations-manage-mods.png)
+
+## Color coding launch configurations
+
+1. [Access the launch configuration settings](#access-launch-configurations-settings)
+2. Click on Accent Color  
+![image](assets/launch-configurations-color.png)
