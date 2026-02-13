@@ -1,6 +1,8 @@
 # Mods
 
-Mods are user-installed modifications that enhance or change the functionality of Guild Wars. They can provide additional features, improve user experience, or add new tools to assist with gameplay
+Mods are user-installed modifications that enhance or change the functionality
+of Guild Wars. They can provide additional features, improve user experience,
+or add new tools to assist with gameplay
 
 ## Open Mod Management view
 
@@ -39,21 +41,23 @@ Mods are user-installed modifications that enhance or change the functionality o
 
 - Auto screen placer
   - Allows you to automatically position and resize Guild Wars windows on launch
-- Daybreak API
+- [Daybreak API](Daybreak-API)
   - Enables Daybreak to inject a custom API module into Guild Wars
   - Exposes functionality that is used by Focus View
   - For a detailed explanation, check [Daybreak API documentation](Daybreak-API#summary)
-- DirectSong
+- [DirectSong](DirectSong)
   - Enables custom Guild Wars soundtracks composed by Jeremy Soule
   - The files need to be downloaded before they can be used
-  - Daybreak automatically downloads the files before enabling the mod for the first time
+  - Daybreak automatically downloads the files before enabling the mod for the
+  first time
 - [gMod](GMod-Management)
   - [Developed by gwdevhub](https://github.com/gwdevhub/gMod)
   - Texture mod loader for Guild Wars
   - Replacement for uMod and texMod
   - Daybreak manages the setup and deployment of texture packs
 - GuildWars Version Checker
-  - Checks for updates to the Guild Wars client and notifies you when a new version is available
+  - Checks for updates to the Guild Wars client and notifies you when a new
+  version is available
   - Disables launch if the client is out of date
 - GWToolbox
   - [Developed by gwdevhub](https://github.com/gwdevhub/GWToolboxpp)
@@ -67,3 +71,6 @@ Mods are user-installed modifications that enhance or change the functionality o
   - [Developed by doitsujin](https://github.com/doitsujin/dxvk)
   - A vulkan based implementation of D3D9
   - Provides smoother framerate on some machines
+- [Wine Prefix](Daybreak-On-Linux)
+  - Manages a wine prefix for Linux installations
+  - Automatically sets up the mods to work with Wine
