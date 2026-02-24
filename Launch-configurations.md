@@ -46,3 +46,9 @@ mods that were set up on the global configuration.
 1. [Access the launch configuration settings](#access-launch-configurations-settings)
 2. Click on Accent Color  
 ![image](assets/launch-configurations-color.png)
+
+## Reordering launch configurations
+
+1. [Access the launch configuration settings](#access-launch-configurations-settings)
+2. Click on the arrows in the reorder row to reorder the launch configurations  
+![image](assets/reorder-launch-configs.png)
