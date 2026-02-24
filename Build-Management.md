@@ -51,3 +51,35 @@ Search for build by typing in the Search text box
 ## Integration with GWToolbox builds
 
 Daybreak supports GWToolbox builds. It can load and save builds managed by GWToolbox as well as export vanilla Guild Wars builds into GWToolbox configuration.
+
+## Build synchronization
+
+Daybreak supports template synchronization through OneDrive accounts.
+
+### Accessing build synchronization view
+
+1. Open the [Build management view](#open-the-build-management-view)
+2. Click on the sync button in the top left side of the titlebar  
+![image](assets/open-build-sync.png)
+3. Perform the OAuth flow with your Microsoft account
+4. Access build sync view  
+![image](assets/build-sync-view.png)
+
+#### Download all remote builds
+
+To download all remote builds, click on the download button on the titlebar  
+![image](assets/download-remote-builds.png)
+
+#### Upload all local builds
+
+To upload all local builds, click on the upload button on the titlebar.  
+*Note: If you upload all local builds, the remote will be updated completely to mirror the local builds, losing any other changes that the remote had*  
+![image](assets/upload-local-builds.png)
+
+#### Download a build
+
+Click on any build from the remote builds to download it locally
+
+#### Upload a build
+
+Click on any build from the local builds to upload it to the remote
