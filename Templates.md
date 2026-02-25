@@ -357,10 +357,12 @@ Heroes are identified by their in-game IDs:
 
 ## Related Files
 
-- [BuildTemplateManager.cs](../Daybreak.Shared/Services/BuildTemplates/BuildTemplateManager.cs)- Main encoding/decoding logic
+- [BuildTemplateManager.cs](../Daybreak.Shared/Services/BuildTemplates/BuildTemplateManager.cs) - Main encoding/decoding logic
 - [DecodeCharStream.cs](../Daybreak.Shared/Services/BuildTemplates/Models/DecodeCharStream.cs) - LSB-first bit reading
 - [EncodeCharStream.cs](../Daybreak.Shared/Services/BuildTemplates/Models/EncodeCharStream.cs) - LSB-first bit writing
-- [BuildMetadata.cs](../Daybreak.Shared/Services/BuildTemplates/Models/BuildMetadata.cs) - Parsed template data structure
+- [SkillTemplateMetadata.cs](../Daybreak.Shared/Models/Guildwars/SkillTemplateMetadata.cs) - Parsed skill template data structure
+- [SkillTemplateParser.cs](../Daybreak.Shared/Services/BuildTemplates/Parsers/SkillTemplateParser.cs) - Current skill template parser (header 14)
+- [LegacySkillTemplateParser.cs](../Daybreak.Shared/Services/BuildTemplates/Parsers/LegacySkillTemplateParser.cs) - Legacy skill template parser (headers 0, 2-13)
 - [PartyLoadout.cs](../Daybreak.Shared/Models/Api/PartyLoadout.cs) - Party composition model
 - [Hero.cs](../Daybreak.Shared/Models/Guildwars/Hero.cs) - Hero definitions
 - [Skill.cs](../Daybreak.Shared/Models/Guildwars/Skill.cs) - Skill definitions
