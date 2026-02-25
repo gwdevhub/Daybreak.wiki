@@ -363,6 +363,8 @@ Heroes are identified by their in-game IDs:
 - [SkillTemplateMetadata.cs](../Daybreak.Shared/Models/Guildwars/SkillTemplateMetadata.cs) - Parsed skill template data structure
 - [SkillTemplateParser.cs](../Daybreak.Shared/Services/BuildTemplates/Parsers/SkillTemplateParser.cs) - Current skill template parser (header 14)
 - [LegacySkillTemplateParser.cs](../Daybreak.Shared/Services/BuildTemplates/Parsers/LegacySkillTemplateParser.cs) - Legacy skill template parser (headers 0, 2-13)
+- [PartyLoadoutTemplateParser.cs](../Daybreak.Shared/Services/BuildTemplates/Parsers/PartyLoadoutTemplateParser.cs) - Party loadout template parser (header 15, type 1)
+- [PartyLoadoutTemplateMetadata.cs](../Daybreak.Shared/Models/Guildwars/PartyLoadoutTemplateMetadata.cs) - Parsed party loadout data structure
 - [PartyLoadout.cs](../Daybreak.Shared/Models/Api/PartyLoadout.cs) - Party composition model
 - [Hero.cs](../Daybreak.Shared/Models/Guildwars/Hero.cs) - Hero definitions
 - [Skill.cs](../Daybreak.Shared/Models/Guildwars/Skill.cs) - Skill definitions
