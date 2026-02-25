@@ -45,7 +45,7 @@ header value as the version number directly.
 | ---- | ----- | ----------- |
 | 4 | Version | Version number (0-13), also serves as header |
 | 2 | Profession Length | Read this value, then `p = value * 2 + 4` |
-| p | Primary Profession | Profession ID (p bits each, e.g., if length=0 → p=4 bits) |
+| p | Primary Profession | Profession ID |
 | p | Secondary Profession | Profession ID (0 = None) |
 | 4 | Attribute Count | Number of attributes with points |
 | 4 | Attribute Length | Read this value, then `a = value + 4` |
@@ -127,6 +127,7 @@ Header 15 tells the parser that we're handling a custom template.
 | *variable* | Data | Actual template data |
 
 Known extended template types:
+
 | Type | Definition |
 | ---- | ---------- |
 | 1 | [Party loadouts](#party-loadouts) |
@@ -142,10 +143,11 @@ incremental upgrades to the loadout schema.
 
 | Bits | Field | Description |
 | ---- | ----- | ----------- |
-| *Extended template bits* | |
+| *Extended template bits* | | |
 | 4 | Version | Version number |
 
 Known versions:
+
 | Version | Definition |
 | ---- | ---------- |
 | 1 | [v1](#party-loadouts-v1) |
@@ -154,8 +156,8 @@ Known versions:
 
 | Bits | Field | Description |
 | ---- | ----- | ----------- |
-| *Extended template bits* | |
-| *Version field* | |
+| *Extended template bits* | | |
+| *Version field* | | |
 | 4 | Party Size | Number of party members (1-8) |
 | *Per party member:* | | |
 | 2 | [Member Type](#party-member-type) | Type of party member |
@@ -191,6 +193,7 @@ details on how the length is calculated***
 ---
 
 ## Variable length encoding
+
 The "length" fields store a code that determines
 how many bits are used for subsequent IDs. This allows smaller
 templates when only low-numbered IDs are needed.
@@ -234,7 +237,7 @@ templates when only low-numbered IDs are needed.
 | 3 | Inspiration Magic |
 | 4 | Blood Magic |
 | 5 | Death Magic |
-| 6 | Soul Reaping | 
+| 6 | Soul Reaping |
 | 7 | Curses |
 | 8 | Air Magic |
 | 9 | Earth Magic |
@@ -298,6 +301,7 @@ templates when only low-numbered IDs are needed.
 | 11 | Non-dyeable item |
 
 ### Party Member Type
+
 | Type | Value |
 | ---- | ----- |
 | Player | 0 |
