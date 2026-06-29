@@ -36,9 +36,26 @@ Please see [Comparison to GwToolboxpp](#comparison-to-gwtoolboxpp) for a compari
 
 ![image](assets/focus-view-hyperlinks.png)
 
-## Vanquishing mode
+## Layout edit mode
 
-When Daybreak detects that the character is in hard mode on a map, it enables the vanquishing resource bar. This bar displays information regarding the vanquishing progress of the current instance
+![image](assets/focus-view-layout-edit-mode.png)
+
+### Enter edit mode
+
+1. Click on the edit layout button in the titlebar to enter edit mode.
+![image](assets/focus-view-edit-layout.png)
+
+### Exit edit mode
+
+1. Click on the save or undo layout buttons in the titlebar to exit edit mode.
+![image](assets/focus-view-exit-edit-layout.png)
+
+### Manage layout
+
+- Drag around components to place them in the Focus View grid.
+- Click on the `x` button on the top right of each component to dismiss them from the view.
+- Click on the `+` button in the titlebar to re-add a dismissed component to the view.
+- Click and drag the bottom right border to resize the components in the grid.
 
 ## Comparison to GWToolboxpp
 
